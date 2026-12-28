@@ -4,7 +4,7 @@
 
 ### Plant Disease Classification
 
-![Plant Disease Predictions](screenshots/predictions.png)
+![Plant Disease Predictions](reports/figures/11_plant_disease_overview.png)
 
 **Advanced | Python · Computer Vision · CNN · TensorFlow/Keras · Transfer Learning**
 
