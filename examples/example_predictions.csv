@@ -1,0 +1,5 @@
+file,row_id,actual_class,predicted_class,confidence
+class_00.jpg,0,Early blight,Early blight,0.99999344
+class_01.jpg,2001,Healthy,Healthy,0.9995528
+class_02.jpg,1000,Late blight,Late blight,1.0
+error_example.jpg,3,Early blight,Late blight,0.53031874

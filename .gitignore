@@ -1,0 +1,43 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+
+# TensorFlow training logs
+logs/
+tensorboard_logs/
+
+# Complete project archive
+Phase_21_Project_19_Plant_Disease_Detection.zip
+
+# Temporary files
+*.tmp
+*.log
+
+# Test cache
+.pytest_cache/
+
+# Operating system files
+Thumbs.db
+.DS_Store

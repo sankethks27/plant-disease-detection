@@ -1,0 +1,429 @@
+row_id,member,leaf_group,split_group,actual_class,actual_id,predicted_id,predicted_class,confidence,correct,probability_0,probability_1,probability_2
+0,Potato___Early_blight/001187a0-57ab-4329-baff-e7246a9edeb0___RS_Early.B 8178.JPG,Potato___Early_blight:::176.0,0,Early blight,0,0,Early blight,0.99999344,True,0.99999344,2.8550662e-10,6.536396e-06
+3,Potato___Early_blight/00d8f10f-5038-4e0f-bb58-0b885ddc0cc5___RS_Early.B 8722.JPG,Potato___Early_blight:::217.0,3,Early blight,0,2,Late blight,0.53031874,False,0.3261233,0.143558,0.53031874
+5,Potato___Early_blight/02578b86-b234-4ac0-9bc3-691b5610e2bf___RS_Early.B 7562.JPG,Potato___Early_blight:::116.0,5,Early blight,0,0,Early blight,0.9999821,True,0.9999821,6.172112e-11,1.7882088e-05
+7,Potato___Early_blight/028f9b73-142f-499a-9c7b-d7c1ed5e5506___RS_Early.B 8546.JPG,Potato___Early_blight:::204.0,7,Early blight,0,0,Early blight,0.999997,True,0.999997,8.52609e-10,3.010809e-06
+8,Potato___Early_blight/034959c1-f1e8-4a79-a6d5-3c1d14efa2f3___RS_Early.B 7136.JPG,Potato___Early_blight:::62.0,8,Early blight,0,0,Early blight,0.99999845,True,0.99999845,4.7793332e-11,1.5184809e-06
+12,Potato___Early_blight/048d18ae-98b1-484d-97da-5a0e69b9ebc1___RS_Early.B 6845.JPG,Potato___Early_blight:::24.0,12,Early blight,0,0,Early blight,0.9960306,True,0.9960306,0.00014733072,0.0038220007
+14,Potato___Early_blight/04ee51b6-07e2-4182-84f8-46b22c8938a2___RS_Early.B 8091.JPG,Potato___Early_blight:::169.0,14,Early blight,0,0,Early blight,0.999987,True,0.999987,3.4078676e-10,1.2952909e-05
+15,Potato___Early_blight/04fd2a46-ddd4-4b0b-8f19-5ecca482a7d5___RS_Early.B 7273.JPG,Potato___Early_blight:::81.0,15,Early blight,0,0,Early blight,0.99851805,True,0.99851805,0.00024805008,0.0012339338
+18,Potato___Early_blight/060fd5a7-1606-4a59-895b-604c90d6b414___RS_Early.B 7205.JPG,Potato___Early_blight:::72.0,18,Early blight,0,0,Early blight,0.9999912,True,0.9999912,1.7380546e-10,8.791889e-06
+26,Potato___Early_blight/08194ca3-f0b2-4aaa-8df8-5ec5ddc6696a___RS_Early.B 8151.JPG,Potato___Early_blight:::174.0,26,Early blight,0,0,Early blight,0.99998224,True,0.99998224,1.4928127e-09,1.780845e-05
+29,Potato___Early_blight/089fb289-4bea-48b6-a29a-3a1d268d9dd3___RS_Early.B 8081.JPG,Potato___Early_blight:::168.0,29,Early blight,0,0,Early blight,0.9999088,True,0.9999088,2.3362443e-13,9.120594e-05
+50,Potato___Early_blight/0d9dbf50-53a9-42b2-8b29-0360fb7dbd98___RS_Early.B 6692.JPG,Potato___Early_blight:::4.0,50,Early blight,0,0,Early blight,0.99999976,True,0.99999976,1.6978797e-12,2.5073004e-07
+54,Potato___Early_blight/0ed45bc2-c8cc-4d65-8f53-bdc10d78a7dc___RS_Early.B 8504.JPG,Potato___Early_blight:::202.0,54,Early blight,0,0,Early blight,0.9999701,True,0.9999701,3.0117757e-08,2.9955987e-05
+65,Potato___Early_blight/1131b92e-ef46-441e-ac5f-c18ac09bf69a___RS_Early.B 8064.JPG,Potato___Early_blight:::167.0,65,Early blight,0,0,Early blight,0.99999976,True,0.99999976,3.655663e-12,2.8179048e-07
+76,Potato___Early_blight/13cfb9dc-8951-44c0-8c16-e96fd6ccc659___RS_Early.B 7070.JPG,Potato___Early_blight:::55.0,76,Early blight,0,0,Early blight,0.9999821,True,0.9999821,9.384894e-10,1.7875625e-05
+82,Potato___Early_blight/16133ed7-f960-44a5-bd03-8e665e777363___RS_Early.B 7504.JPG,Potato___Early_blight:::109.0,82,Early blight,0,0,Early blight,0.9999988,True,0.9999988,4.6529225e-11,1.238733e-06
+84,Potato___Early_blight/17520079-9d7b-481a-bc9e-676c5404d160___RS_Early.B 6774.JPG,Potato___Early_blight:::14.0,84,Early blight,0,0,Early blight,0.99999654,True,0.99999654,5.133592e-11,3.4170253e-06
+97,Potato___Early_blight/1a77c047-7ed8-4f02-bfaf-a19e7a67c3dd___RS_Early.B 7076.JPG,Potato___Early_blight:::55.0,76,Early blight,0,0,Early blight,0.99999785,True,0.99999785,2.5616578e-11,2.1843705e-06
+107,Potato___Early_blight/1d2ec63e-acfb-4a80-ba21-853a724fff4a___RS_Early.B 8083.JPG,Potato___Early_blight:::168.0,29,Early blight,0,0,Early blight,0.99998057,True,0.99998057,2.5766375e-11,1.9393587e-05
+109,Potato___Early_blight/1d466431-007d-4b3b-bd45-b09f1a6f7bad___RS_Early.B 8932.JPG,Potato___Early_blight:::231.0,109,Early blight,0,0,Early blight,0.99990463,True,0.99990463,7.1939414e-09,9.53057e-05
+113,Potato___Early_blight/1defd277-6394-4049-895d-470f1e27e189___RS_Early.B 8931.JPG,Potato___Early_blight:::231.0,109,Early blight,0,0,Early blight,0.9998259,True,0.9998259,1.2416568e-09,0.0001741286
+115,Potato___Early_blight/1e99ce6b-b7fa-4ae1-9076-279f430b8c5f___RS_Early.B 7092.JPG,Potato___Early_blight:::57.0,115,Early blight,0,0,Early blight,0.9999993,True,0.9999993,3.4573643e-11,6.774254e-07
+116,Potato___Early_blight/1ee04a42-fa1c-4f6b-a88b-4cf583b188ea___RS_Early.B 8494.JPG,Potato___Early_blight:::201.0,116,Early blight,0,0,Early blight,0.9903357,True,0.9903357,5.99269e-10,0.009664273
+122,Potato___Early_blight/203357f4-1deb-42b2-99ed-32df34aa166c___RS_Early.B 6780.JPG,Potato___Early_blight:::14.0,84,Early blight,0,0,Early blight,0.9999795,True,0.9999795,3.6488215e-10,2.0559115e-05
+129,Potato___Early_blight/21ca5caf-147b-4a1a-a2da-edfc1c81b62e___RS_Early.B 8926.JPG,Potato___Early_blight:::231.0,109,Early blight,0,0,Early blight,0.99893326,True,0.99893326,6.7628587e-09,0.0010667853
+133,Potato___Early_blight/22d1678a-3abd-4fe6-ac13-b654e2589280___RS_Early.B 8523.JPG,Potato___Early_blight:::203.0,133,Early blight,0,0,Early blight,0.9461988,True,0.9461988,3.0762033e-06,0.053798128
+139,Potato___Early_blight/24ced43c-a862-4e3d-8300-dffd350de2c4___RS_Early.B 6957.JPG,Potato___Early_blight:::39.0,139,Early blight,0,0,Early blight,0.9999969,True,0.9999969,4.495432e-12,3.0576998e-06
+148,Potato___Early_blight/26f15c9c-5cbf-49c8-ac4e-c5b15d03e319___RS_Early.B 9022.JPG,Potato___Early_blight:::239.0,148,Early blight,0,0,Early blight,0.99999833,True,0.99999833,4.143924e-10,1.6539324e-06
+156,Potato___Early_blight/29508e75-1a9d-4838-b929-cf42f8638e83___RS_Early.B 6782.JPG,Potato___Early_blight:::15.0,156,Early blight,0,0,Early blight,0.9989354,True,0.9989354,1.5641848e-10,0.001064635
+157,Potato___Early_blight/29922d76-0eda-4e7c-89af-7688c656bfdd___RS_Early.B 8353.JPG,Potato___Early_blight:::192.0,157,Early blight,0,0,Early blight,0.9995041,True,0.9995041,4.607032e-08,0.0004959104
+177,Potato___Early_blight/2d149f7a-4b0a-40a6-8d0b-1d1f14e5e696___RS_Early.B 9143.JPG,Potato___Early_blight:::245.0,177,Early blight,0,0,Early blight,0.9995004,True,0.9995004,7.7947905e-11,0.0004995367
+181,Potato___Early_blight/2ebb14eb-0e87-468c-a1cb-80579a77a37a___RS_Early.B 7044.JPG,Potato___Early_blight:::51.0,181,Early blight,0,0,Early blight,0.99999857,True,0.99999857,7.873262e-09,1.4373429e-06
+182,Potato___Early_blight/2ec0f91e-b8a4-4aeb-9e08-8bd32b492487___RS_Early.B 7502.JPG,Potato___Early_blight:::109.0,82,Early blight,0,0,Early blight,0.99999917,True,0.99999917,9.622552e-12,8.830525e-07
+191,Potato___Early_blight/33019904-ac3b-4083-a192-ce4092758ddd___RS_Early.B 8344.JPG,Potato___Early_blight:::191.0,191,Early blight,0,0,Early blight,0.9999939,True,0.9999939,4.4295887e-09,6.1150404e-06
+192,Potato___Early_blight/334fd34b-f4aa-4cc2-9ac9-8b85df65b96c___RS_Early.B 6773.JPG,Potato___Early_blight:::13.0,192,Early blight,0,0,Early blight,0.9969434,True,0.9969434,2.864082e-08,0.003056567
+193,Potato___Early_blight/336e5156-8947-46a7-a6fb-e993255d9091___RS_Early.B 8085.JPG,Potato___Early_blight:::168.0,29,Early blight,0,2,Late blight,0.9194543,False,0.08054568,4.9566236e-08,0.9194543
+203,Potato___Early_blight/357b61ef-a56b-4207-aa26-161b0ef3e635___RS_Early.B 8492.JPG,Potato___Early_blight:::201.0,116,Early blight,0,2,Late blight,0.9647781,False,0.035221875,2.8200846e-08,0.9647781
+212,Potato___Early_blight/37da60b5-9c33-4fe7-95d4-3a2db2a7702b___RS_Early.B 8359.JPG,Potato___Early_blight:::192.0,157,Early blight,0,0,Early blight,0.89558643,True,0.89558643,6.582673e-06,0.10440689
+228,Potato___Early_blight/3c3a9c2c-3387-4666-9f42-4d14142e9500___RS_Early.B 8499.JPG,Potato___Early_blight:::202.0,54,Early blight,0,0,Early blight,0.9999893,True,0.9999893,7.2423805e-09,1.068396e-05
+238,Potato___Early_blight/403aa255-393c-43b4-8f68-f68efbf4f5df___RS_Early.B 8544.JPG,Potato___Early_blight:::204.0,7,Early blight,0,0,Early blight,0.99998415,True,0.99998415,2.1414023e-11,1.5831674e-05
+245,Potato___Early_blight/41f4502c-34aa-45a5-b593-7191f7a62f96___RS_Early.B 8774.JPG,Potato___Early_blight:::221.0,245,Early blight,0,0,Early blight,0.99982387,True,0.99982387,4.3835636e-05,0.00013227612
+247,Potato___Early_blight/4217355a-471b-4045-9199-55003f2c9b99___RS_Early.B 7469.JPG,Potato___Early_blight:::105.0,247,Early blight,0,0,Early blight,0.9999999,True,0.9999999,4.5707344e-12,7.37987e-08
+251,Potato___Early_blight/432f1b02-9493-4cf1-8ef7-a40f817e43ff___RS_Early.B 8497.JPG,Potato___Early_blight:::201.0,116,Early blight,0,0,Early blight,0.98294467,True,0.98294467,9.680982e-06,0.017045591
+253,Potato___Early_blight/438176fc-2e4a-45d1-9014-3eb2391c5832___RS_Early.B 8147.JPG,Potato___Early_blight:::174.0,26,Early blight,0,0,Early blight,0.9996326,True,0.9996326,2.9930198e-09,0.0003673284
+257,Potato___Early_blight/454203b9-0376-4db3-92ed-047545daa7c6___RS_Early.B 6953.JPG,Potato___Early_blight:::39.0,139,Early blight,0,0,Early blight,0.99998677,True,0.99998677,1.2525177e-10,1.3230833e-05
+260,Potato___Early_blight/46819687-0705-4628-8748-9cb356587f30___RS_Early.B 8421.JPG,Potato___Early_blight:::197.0,260,Early blight,0,0,Early blight,0.9998079,True,0.9998079,6.300608e-10,0.00019218042
+266,Potato___Early_blight/4857420e-b28e-4bb5-aa03-5e333cf27af0___RS_Early.B 6847.JPG,Potato___Early_blight:::24.0,12,Early blight,0,0,Early blight,0.9997365,True,0.9997365,1.4853265e-05,0.00024856624
+272,Potato___Early_blight/4a06db68-bed1-4ae6-80ba-e9df70fa6f7b___RS_Early.B 8657.JPG,Potato___Early_blight:::213.0,272,Early blight,0,0,Early blight,0.99973196,True,0.99973196,6.038058e-09,0.00026799794
+280,Potato___Early_blight/4b925312-1973-41cf-afdf-9090d02dd539___RS_Early.B 7913.JPG,Potato___Early_blight:::151.0,280,Early blight,0,0,Early blight,0.9999646,True,0.9999646,1.7414334e-09,3.5360157e-05
+289,Potato___Early_blight/4d943ff8-e048-43c6-8861-4cdc6adab6a0___RS_Early.B 8726.JPG,Potato___Early_blight:::217.0,3,Early blight,0,0,Early blight,0.99954396,True,0.99954396,1.2196158e-05,0.0004438413
+300,Potato___Early_blight/4f5ed8b8-7266-451d-a726-c1dbba2e5381___RS_Early.B 7384.JPG,Potato___Early_blight:::94.0,300,Early blight,0,0,Early blight,0.9999995,True,0.9999995,1.5469424e-12,4.2986554e-07
+307,Potato___Early_blight/51e028c1-7aec-46e9-a389-391bc38b46f3___RS_Early.B 8505.JPG,Potato___Early_blight:::202.0,54,Early blight,0,0,Early blight,0.99998426,True,0.99998426,2.6875205e-10,1.5713313e-05
+310,Potato___Early_blight/520475a1-5acf-433f-a306-cff6ec1a99ef___RS_Early.B 9159.JPG,Potato___Early_blight:::246.0,310,Early blight,0,0,Early blight,0.9999639,True,0.9999639,9.533425e-09,3.612005e-05
+312,Potato___Early_blight/52fb5725-33cf-4076-9abc-93311d027da2___RS_Early.B 8415.JPG,Potato___Early_blight:::197.0,260,Early blight,0,0,Early blight,0.99873346,True,0.99873346,1.4783127e-10,0.0012665079
+314,Potato___Early_blight/53de9716-fcc5-4241-9e8d-21792a5cf226___RS_Early.B 9014.JPG,Potato___Early_blight:::239.0,148,Early blight,0,0,Early blight,0.99999046,True,0.99999046,8.918082e-09,9.578805e-06
+318,Potato___Early_blight/54260e42-8e3f-44c2-b252-c784391ce639___RS_Early.B 7508.JPG,Potato___Early_blight:::109.0,82,Early blight,0,0,Early blight,0.9999999,True,0.9999999,3.3464004e-12,1.318322e-07
+325,Potato___Early_blight/56a6692b-15ba-4097-aba1-ba428b6fefcd___RS_Early.B 7899.JPG,Potato___Early_blight:::150.0,325,Early blight,0,0,Early blight,0.9999988,True,0.9999988,2.0877009e-12,1.1881905e-06
+328,Potato___Early_blight/5755142f-0cba-45b7-a563-beb1bf6db374___RS_Early.B 8321.JPG,Potato___Early_blight:::189.0,328,Early blight,0,0,Early blight,0.89496344,True,0.89496344,1.47152015e-08,0.105036534
+342,Potato___Early_blight/5abfa537-636f-41df-a833-311a3018aac9___RS_Early.B 8176.JPG,Potato___Early_blight:::176.0,0,Early blight,0,0,Early blight,0.99999213,True,0.99999213,1.2516209e-11,7.877159e-06
+350,Potato___Early_blight/5caecfc6-8e1d-401b-8014-763dec01cb98___RS_Early.B 8063.JPG,Potato___Early_blight:::167.0,65,Early blight,0,0,Early blight,0.9999999,True,0.9999999,4.8845372e-12,7.717593e-08
+355,Potato___Early_blight/5de34904-b1e6-48ef-9daf-73d80f5cc6c3___RS_Early.B 8345.JPG,Potato___Early_blight:::191.0,191,Early blight,0,0,Early blight,0.9999876,True,0.9999876,3.029034e-10,1.2411283e-05
+367,Potato___Early_blight/6173dbe2-1379-4241-a43e-7cbad448b6cc___RS_Early.B 6993.JPG,Potato___Early_blight:::44.0,367,Early blight,0,0,Early blight,0.9999336,True,0.9999336,3.5997688e-10,6.641361e-05
+371,Potato___Early_blight/61f4f7c5-cebe-471a-9be9-b595255b7fb4___RS_Early.B 7029.JPG,Potato___Early_blight:::49.0,371,Early blight,0,0,Early blight,0.9999956,True,0.9999956,8.2911615e-11,4.391524e-06
+376,Potato___Early_blight/6319585f-ed2f-4657-ae79-a23db65d0fce___RS_Early.B 7033.JPG,Potato___Early_blight:::49.0,371,Early blight,0,0,Early blight,0.9999995,True,0.9999995,3.6808748e-10,4.6561448e-07
+380,Potato___Early_blight/64cab763-3fa2-483c-abc6-1d203f26f88e___RS_Early.B 6671.JPG,Potato___Early_blight:::1.0,380,Early blight,0,0,Early blight,0.9999918,True,0.9999918,2.1725796e-10,8.182919e-06
+389,Potato___Early_blight/66785df0-db24-4c3d-821b-8ab94e7e6a06___RS_Early.B 7086.JPG,Potato___Early_blight:::57.0,115,Early blight,0,0,Early blight,0.9999901,True,0.9999901,6.2356253e-10,9.9331155e-06
+391,Potato___Early_blight/66a98640-59d3-4c9b-9853-773c78ac6375___RS_Early.B 6784.JPG,Potato___Early_blight:::15.0,156,Early blight,0,0,Early blight,0.9999969,True,0.9999969,6.6514855e-13,3.1072589e-06
+413,Potato___Early_blight/6bd7d398-9cce-4282-a853-9625a641ebd6___RS_Early.B 8416.JPG,Potato___Early_blight:::197.0,260,Early blight,0,0,Early blight,0.9991129,True,0.9991129,4.6597957e-09,0.0008871361
+414,Potato___Early_blight/6c5385cd-d362-4810-b4e8-58ab768c706c___RS_Early.B 8323.JPG,Potato___Early_blight:::189.0,328,Early blight,0,0,Early blight,0.9858435,True,0.9858435,1.3743683e-09,0.014156573
+416,Potato___Early_blight/6cd8e267-d5ae-4baa-a872-4c0fc5a37d67___RS_Early.B 8184.JPG,Potato___Early_blight:::176.0,0,Early blight,0,0,Early blight,0.9999993,True,0.9999993,1.1785255e-11,7.1332033e-07
+423,Potato___Early_blight/6f75cbf6-25c5-4b56-911d-c8a6ffa242d4___RS_Early.B 7914.JPG,Potato___Early_blight:::151.0,280,Early blight,0,0,Early blight,0.99982363,True,0.99982363,8.635893e-11,0.00017644897
+426,Potato___Early_blight/6fcaba16-dfce-431a-b268-e0826a101553___RS_Early.B 6695.JPG,Potato___Early_blight:::4.0,50,Early blight,0,0,Early blight,0.9999994,True,0.9999994,1.366694e-11,6.304e-07
+430,Potato___Early_blight/70da76f2-b067-40f0-82d2-16b2dec3e189___RS_Early.B 8358.JPG,Potato___Early_blight:::192.0,157,Early blight,0,0,Early blight,0.9999707,True,0.9999707,3.276087e-09,2.9355124e-05
+438,Potato___Early_blight/72f7fa2c-974f-42af-99c3-fd4739d64050___RS_Early.B 8772.JPG,Potato___Early_blight:::221.0,245,Early blight,0,0,Early blight,0.99943596,True,0.99943596,0.00012434255,0.00043962116
+442,Potato___Early_blight/73845010-b5b2-4604-8055-388c4222592a___RS_Early.B 6767.JPG,Potato___Early_blight:::13.0,192,Early blight,0,0,Early blight,0.99999154,True,0.99999154,3.009776e-10,8.499253e-06
+447,Potato___Early_blight/7486e823-64f7-4e43-ab51-26261b077fc2___RS_Early.B 6785.JPG,Potato___Early_blight:::15.0,156,Early blight,0,0,Early blight,0.99965703,True,0.99965703,1.3324836e-08,0.00034297892
+448,Potato___Early_blight/74bedc99-e24e-43de-a17c-003822c8af41___RS_Early.B 8725.JPG,Potato___Early_blight:::217.0,3,Early blight,0,0,Early blight,0.52986056,True,0.52986056,0.27108118,0.19905832
+450,Potato___Early_blight/7584a5b8-b701-4255-9dde-a60b6442cc37___RS_Early.B 9154.JPG,Potato___Early_blight:::246.0,310,Early blight,0,0,Early blight,0.9999865,True,0.9999865,9.010862e-08,1.3397992e-05
+452,Potato___Early_blight/769b00f1-f5cf-4dee-a2c6-6e97414450f6___RS_Early.B 9149.JPG,Potato___Early_blight:::245.0,177,Early blight,0,0,Early blight,0.99902225,True,0.99902225,3.5824393e-10,0.0009777766
+456,Potato___Early_blight/77b04047-8450-47d1-82f1-48f09f83387c___RS_Early.B 7042.JPG,Potato___Early_blight:::51.0,181,Early blight,0,0,Early blight,0.99988747,True,0.99988747,1.31384e-09,0.00011254285
+459,Potato___Early_blight/78313ae7-3589-4d23-a5b6-0457e500bd1a___RS_Early.B 6768.JPG,Potato___Early_blight:::13.0,192,Early blight,0,0,Early blight,0.9999567,True,0.9999567,6.801902e-08,4.3202035e-05
+461,Potato___Early_blight/78ca2c95-f7b7-43b8-a91f-9ca12ac814e8___RS_Early.B 7137.JPG,Potato___Early_blight:::62.0,8,Early blight,0,0,Early blight,0.9999999,True,0.9999999,1.1484715e-14,8.8937625e-08
+464,Potato___Early_blight/7a7ff9ee-1d6f-4ca8-a393-9c56ca74d7bb___RS_Early.B 8158.JPG,Potato___Early_blight:::174.0,26,Early blight,0,0,Early blight,1.0,True,1.0,1.2000684e-12,2.3012358e-08
+467,Potato___Early_blight/7ace85c1-a488-4df2-8162-b73c17032099___RS_Early.B 7541.JPG,Potato___Early_blight:::113.0,467,Early blight,0,0,Early blight,0.9999751,True,0.9999751,9.271211e-10,2.48856e-05
+472,Potato___Early_blight/7cc0cb45-7fae-4d55-8dce-aa5e4484b7d9___RS_Early.B 7088.JPG,Potato___Early_blight:::57.0,115,Early blight,0,0,Early blight,0.9999999,True,0.9999999,3.0819488e-12,8.5323705e-08
+473,Potato___Early_blight/7d056cd3-76d1-49f5-8491-a25e4fc4f852___RS_Early.B 8414.JPG,Potato___Early_blight:::197.0,260,Early blight,0,0,Early blight,0.9978046,True,0.9978046,4.35171e-08,0.0021954335
+503,Potato___Early_blight/853f6d7a-836c-4829-ba2c-2eeada2089cc___RS_Early.B 7208.JPG,Potato___Early_blight:::72.0,18,Early blight,0,0,Early blight,0.99999857,True,0.99999857,5.294666e-13,1.4813802e-06
+514,Potato___Early_blight/87c0254c-c987-4c54-adda-45c5e7346170___RS_Early.B 8848.JPG,Potato___Early_blight:::227.0,514,Early blight,0,0,Early blight,0.99999666,True,0.99999666,1.4326042e-07,3.1854524e-06
+515,Potato___Early_blight/887347a3-ee1c-4141-a423-ffe050dd246e___RS_Early.B 7851.JPG,Potato___Early_blight:::145.0,515,Early blight,0,0,Early blight,0.9999814,True,0.9999814,3.9534745e-10,1.8552382e-05
+518,Potato___Early_blight/89273b26-09d5-4bf7-a6a5-22c47a613b93___RS_Early.B 7383.JPG,Potato___Early_blight:::94.0,300,Early blight,0,0,Early blight,0.9999888,True,0.9999888,2.6067422e-08,1.12354855e-05
+523,Potato___Early_blight/8ace7694-6cdd-495e-a987-f9c0ee82bcab___RS_Early.B 9016.JPG,Potato___Early_blight:::239.0,148,Early blight,0,0,Early blight,0.99998426,True,0.99998426,4.5637005e-09,1.576325e-05
+526,Potato___Early_blight/8bcbd0ab-e530-4b6c-83a2-e0c649abbdaf___RS_Early.B 6676.JPG,Potato___Early_blight:::1.0,380,Early blight,0,0,Early blight,1.0,True,1.0,1.4167642e-11,3.2100367e-08
+529,Potato___Early_blight/8c1f94fb-d8e0-4607-a967-b71408dfd1ab___RS_Early.B 8723.JPG,Potato___Early_blight:::217.0,3,Early blight,0,0,Early blight,0.7756616,True,0.7756616,0.0005804954,0.22375794
+535,Potato___Early_blight/8df7a062-73d6-468e-8354-baa641dd69b3___RS_Early.B 7072.JPG,Potato___Early_blight:::55.0,76,Early blight,0,0,Early blight,0.9999865,True,0.9999865,2.6493473e-12,1.3482755e-05
+541,Potato___Early_blight/8f0e2872-e5c6-43b2-97f9-269da00cd400___RS_Early.B 8089.JPG,Potato___Early_blight:::168.0,29,Early blight,0,0,Early blight,0.9996792,True,0.9996792,4.1208648e-11,0.00032075573
+543,Potato___Early_blight/8f3f9eed-1a3d-4f0f-adcc-0fe3a832d95f___RS_Early.B 8518.JPG,Potato___Early_blight:::203.0,133,Early blight,0,0,Early blight,0.8095756,True,0.8095756,3.1649685e-07,0.19042408
+545,Potato___Early_blight/8f78af6a-aec1-4e63-a27b-bada4a56d636___RS_Early.B 7643.JPG,Potato___Early_blight:::126.0,545,Early blight,0,0,Early blight,0.9999901,True,0.9999901,2.5253616e-10,9.891955e-06
+546,Potato___Early_blight/8f9aef15-0a7e-4b1f-883f-30b8cbc72fe4___RS_Early.B 7898.JPG,Potato___Early_blight:::150.0,325,Early blight,0,0,Early blight,0.99999726,True,0.99999726,1.906303e-11,2.7952103e-06
+550,Potato___Early_blight/902d81fd-7e78-44b6-b71b-efa61e018c65___RS_Early.B 8100.JPG,Potato___Early_blight:::169.0,14,Early blight,0,0,Early blight,0.99999845,True,0.99999845,3.2835703e-14,1.5732031e-06
+558,Potato___Early_blight/91008080-0b15-41f0-ab72-5b6a3582239d___RS_Early.B 6954.JPG,Potato___Early_blight:::39.0,139,Early blight,0,0,Early blight,0.99999046,True,0.99999046,5.3913075e-11,9.529347e-06
+561,Potato___Early_blight/9141a8b4-6144-446d-b71d-925bcd432840___RS_Early.B 8648.JPG,Potato___Early_blight:::213.0,272,Early blight,0,0,Early blight,0.99928254,True,0.99928254,2.6546207e-09,0.000717443
+573,Potato___Early_blight/94eb2aa6-7f9e-4a5a-b519-2106984e9a7d___RS_Early.B 8770.JPG,Potato___Early_blight:::221.0,245,Early blight,0,0,Early blight,0.99996305,True,0.99996305,1.8300678e-06,3.5205892e-05
+576,Potato___Early_blight/95cd8c85-b3b1-4d90-828d-1c93ea98977a___RS_Early.B 9109.JPG,Potato___Early_blight:::243.0,576,Early blight,0,0,Early blight,0.99993217,True,0.99993217,3.9649413e-09,6.777037e-05
+582,Potato___Early_blight/9846eead-9fc1-4c35-8b63-1adfbdf0b118___RS_Early.B 8325.JPG,Potato___Early_blight:::189.0,328,Early blight,0,0,Early blight,0.99903846,True,0.99903846,7.3009554e-09,0.00096162426
+591,Potato___Early_blight/99d75573-472e-4f57-ab82-b49b78853d03___RS_Early.B 7847.JPG,Potato___Early_blight:::145.0,515,Early blight,0,0,Early blight,0.9999167,True,0.9999167,1.45064e-10,8.3293016e-05
+598,Potato___Early_blight/9c77f930-5d28-4b1f-8274-30c2c2dc82fb___RS_Early.B 8347.JPG,Potato___Early_blight:::191.0,191,Early blight,0,0,Early blight,0.99999404,True,0.99999404,4.2663914e-13,5.912083e-06
+603,Potato___Early_blight/9ce9c6dc-b20c-47f8-91e0-31886945c4bb___RS_Early.B 8094.JPG,Potato___Early_blight:::169.0,14,Early blight,0,0,Early blight,0.9971578,True,0.9971578,1.1065294e-07,0.0028421246
+606,Potato___Early_blight/9db872fc-f367-4dfa-b1f7-23490bb4552b___RS_Early.B 8842.JPG,Potato___Early_blight:::227.0,514,Early blight,0,0,Early blight,0.9999993,True,0.9999993,7.994364e-11,6.951078e-07
+607,Potato___Early_blight/9e092cd4-dcd4-4f9b-a901-48ac13a6deb0___RS_Early.B 8343.JPG,Potato___Early_blight:::191.0,191,Early blight,0,0,Early blight,0.99999225,True,0.99999225,1.9666734e-12,7.732113e-06
+615,Potato___Early_blight/a0d8a499-e9e4-4c88-829c-7c2270073735___RS_Early.B 8525.JPG,Potato___Early_blight:::203.0,133,Early blight,0,0,Early blight,0.9848876,True,0.9848876,3.3487431e-06,0.015108956
+616,Potato___Early_blight/a10b278a-fcce-4cf4-aada-254e89050be5___RS_Early.B 7524.JPG,Potato___Early_blight:::111.0,616,Early blight,0,0,Early blight,0.9914745,True,0.9914745,4.076559e-06,0.008521516
+619,Potato___Early_blight/a29ed5b2-153c-4f0e-a633-f698c9ff51d2___RS_Early.B 8840.JPG,Potato___Early_blight:::227.0,514,Early blight,0,0,Early blight,0.99999595,True,0.99999595,2.7977893e-11,4.0503537e-06
+623,Potato___Early_blight/a3fe02f0-6d49-4e9a-ba9a-ac26e8b65ca9___RS_Early.B 7560.JPG,Potato___Early_blight:::116.0,5,Early blight,0,0,Early blight,0.99991965,True,0.99991965,1.36790135e-08,8.034849e-05
+629,Potato___Early_blight/a5b278e7-448e-40ae-80c2-d286f2681d10___RS_Early.B 7900.JPG,Potato___Early_blight:::150.0,325,Early blight,0,0,Early blight,0.9999838,True,0.9999838,4.782544e-12,1.625199e-05
+630,Potato___Early_blight/a5e73fd4-6d3e-4037-b440-f4e5234e4459___RS_Early.B 7645.JPG,Potato___Early_blight:::126.0,545,Early blight,0,0,Early blight,0.99930966,True,0.99930966,5.6238907e-08,0.0006903967
+633,Potato___Early_blight/a6995958-6344-4d37-9b99-d3bc3d40ab67___RS_Early.B 7210.JPG,Potato___Early_blight:::72.0,18,Early blight,0,0,Early blight,0.99982977,True,0.99982977,1.2904872e-11,0.00017021986
+636,Potato___Early_blight/a801f66c-b8bc-42e5-ad5b-99f68d219fa9___RS_Early.B 8552.JPG,Potato___Early_blight:::204.0,7,Early blight,0,0,Early blight,0.99761,True,0.99761,2.4480797e-09,0.002389969
+639,Potato___Early_blight/a89d6e67-d60e-49b5-8b87-e137b6a5181c___RS_Early.B 7472.JPG,Potato___Early_blight:::105.0,247,Early blight,0,0,Early blight,0.99999976,True,0.99999976,4.1009026e-11,1.8842695e-07
+645,Potato___Early_blight/aa7e5986-6fa1-4b25-9861-cbae56886280___RS_Early.B 8545.JPG,Potato___Early_blight:::204.0,7,Early blight,0,0,Early blight,0.99999356,True,0.99999356,3.4489665e-11,6.447081e-06
+646,Potato___Early_blight/aaa394b2-f7d5-41a5-97eb-acc4068ef72d___RS_Early.B 9155.JPG,Potato___Early_blight:::246.0,310,Early blight,0,0,Early blight,0.99997485,True,0.99997485,8.4002615e-08,2.5016037e-05
+650,Potato___Early_blight/abb9a8c4-5d0f-443a-b7c9-780036ffe76c___RS_Early.B 7380.JPG,Potato___Early_blight:::94.0,300,Early blight,0,0,Early blight,0.999951,True,0.999951,4.0174593e-09,4.894363e-05
+652,Potato___Early_blight/ac40d7e9-e650-40f1-b894-22f495febefd___RS_Early.B 7276.JPG,Potato___Early_blight:::81.0,15,Early blight,0,0,Early blight,0.9998023,True,0.9998023,9.4009914e-07,0.00019679642
+657,Potato___Early_blight/ad8c76f3-16b3-4d7f-a9e9-cbec8c398d34___RS_Early.B 6694.JPG,Potato___Early_blight:::4.0,50,Early blight,0,0,Early blight,0.9999989,True,0.9999989,1.8703453e-10,1.0526985e-06
+659,Potato___Early_blight/ae25f262-234e-4ee1-96ad-3e47ddfbea9d___RS_Early.B 6670.JPG,Potato___Early_blight:::1.0,380,Early blight,0,0,Early blight,0.99982125,True,0.99982125,2.3956753e-08,0.00017878864
+661,Potato___Early_blight/ae5a9be8-5bd6-4542-8766-6c7bb8c61ded___RS_Early.B 8182.JPG,Potato___Early_blight:::176.0,0,Early blight,0,0,Early blight,0.99999917,True,0.99999917,1.0282869e-11,8.0510415e-07
+670,Potato___Early_blight/b1b3c9c7-a4b9-4048-be45-fa9c5e507c66___RS_Early.B 7466.JPG,Potato___Early_blight:::105.0,247,Early blight,0,0,Early blight,0.99999976,True,0.99999976,2.2070713e-10,2.5047433e-07
+676,Potato___Early_blight/b2e6d502-8a02-4493-ae91-34bad50b6040___RS_Early.B 7537.JPG,Potato___Early_blight:::113.0,467,Early blight,0,0,Early blight,0.9999993,True,0.9999993,1.033855e-10,7.3140086e-07
+680,Potato___Early_blight/b39bbf50-eae1-49ca-bd12-e776e3680d8b___RS_Early.B 6775.JPG,Potato___Early_blight:::14.0,84,Early blight,0,0,Early blight,0.99998534,True,0.99998534,1.9589226e-11,1.4673655e-05
+681,Potato___Early_blight/b3d44557-f696-4fc9-b144-dec4f4ba9452___RS_Early.B 9110.JPG,Potato___Early_blight:::243.0,576,Early blight,0,0,Early blight,0.9725938,True,0.9725938,1.0448366e-06,0.027405174
+683,Potato___Early_blight/b472654c-a32f-4c8f-b424-da6e415febf9___RS_Early.B 8930.JPG,Potato___Early_blight:::231.0,109,Early blight,0,0,Early blight,0.9999988,True,0.9999988,3.2900793e-10,1.1984966e-06
+684,Potato___Early_blight/b475147c-92bc-419a-b2c3-7d5aabbb79ec___RS_Early.B 7379.JPG,Potato___Early_blight:::94.0,300,Early blight,0,0,Early blight,0.99996614,True,0.99996614,4.5590243e-09,3.3898767e-05
+686,Potato___Early_blight/b512ab1a-0ea5-47d6-b998-7c9f32ed3329___RS_Early.B 7250.JPG,Potato___Early_blight:::78.0,686,Early blight,0,0,Early blight,0.9998115,True,0.9998115,2.927561e-11,0.00018858428
+688,Potato___Early_blight/b54a2105-b9a4-4665-9e34-44df46d0be5a___RS_Early.B 8507.JPG,Potato___Early_blight:::202.0,54,Early blight,0,0,Early blight,0.9999982,True,0.9999982,2.718178e-12,1.7657218e-06
+689,Potato___Early_blight/b6220993-c51f-48fa-bee9-fb5cb89cc0c4___RS_Early.B 7467.JPG,Potato___Early_blight:::105.0,247,Early blight,0,0,Early blight,0.9999999,True,0.9999999,5.2781727e-11,1.7620755e-07
+691,Potato___Early_blight/b6b036b0-6869-48b8-b861-a6a85d1b2b97___RS_Early.B 6850.JPG,Potato___Early_blight:::24.0,12,Early blight,0,0,Early blight,0.9990287,True,0.9990287,0.00064182474,0.00032955108
+692,Potato___Early_blight/b6b4aa28-edc4-4e9f-bc0d-bd4b0ec085a2___RS_Early.B 7559.JPG,Potato___Early_blight:::116.0,5,Early blight,0,0,Early blight,0.999559,True,0.999559,3.1513956e-08,0.0004410233
+704,Potato___Early_blight/b954c296-ae18-4efb-8a8c-450486faa919___RS_Early.B 6998.JPG,Potato___Early_blight:::44.0,367,Early blight,0,0,Early blight,0.9999968,True,0.9999968,3.273699e-09,3.1969416e-06
+708,Potato___Early_blight/ba96aab6-adb5-4021-b6ad-3305f50aec12___RS_Early.B 7317.JPG,Potato___Early_blight:::86.0,708,Early blight,0,0,Early blight,0.9999888,True,0.9999888,1.1816233e-08,1.1242012e-05
+719,Potato___Early_blight/bcedd1ec-17b4-495b-b47f-5877ef836f88___RS_Early.B 7248.JPG,Potato___Early_blight:::78.0,686,Early blight,0,0,Early blight,0.9458224,True,0.9458224,6.8264847e-09,0.05417759
+720,Potato___Early_blight/bcf169b0-dea7-49eb-b976-4a2d1f36c574___RS_Early.B 7870.JPG,Potato___Early_blight:::147.0,720,Early blight,0,0,Early blight,0.999997,True,0.999997,2.9330663e-12,2.9820387e-06
+726,Potato___Early_blight/beb20b26-07f9-4215-8264-dca1283514ac___RS_Early.B 7644.JPG,Potato___Early_blight:::126.0,545,Early blight,0,0,Early blight,0.99995136,True,0.99995136,5.205715e-10,4.859195e-05
+731,Potato___Early_blight/c10de41b-4c38-41c4-b278-600071051453___RS_Early.B 8093.JPG,Potato___Early_blight:::169.0,14,Early blight,0,0,Early blight,0.99515706,True,0.99515706,1.1308137e-08,0.0048428806
+735,Potato___Early_blight/c18f83e1-2144-440f-9603-74fe58c66073___RS_Early.B 7844.JPG,Potato___Early_blight:::145.0,515,Early blight,0,0,Early blight,0.9999858,True,0.9999858,2.4923522e-10,1.4150118e-05
+737,Potato___Early_blight/c2cc82b8-9f74-4e40-9792-c121a89a84c0___RS_Early.B 8524.JPG,Potato___Early_blight:::203.0,133,Early blight,0,0,Early blight,0.9405752,True,0.9405752,2.197081e-06,0.05942254
+739,Potato___Early_blight/c3356ff5-91b3-4673-b1d2-d47195b162cd___RS_Early.B 8352.JPG,Potato___Early_blight:::192.0,157,Early blight,0,0,Early blight,0.99987996,True,0.99987996,1.6369738e-08,0.0001200364
+744,Potato___Early_blight/c42b5e69-2673-42ef-8e14-a785fea3aad6___RS_Early.B 9107.JPG,Potato___Early_blight:::243.0,576,Early blight,0,0,Early blight,0.97616005,True,0.97616005,5.828247e-06,0.023834152
+751,Potato___Early_blight/c4ec31de-5466-49c0-b034-84a825327e0b___RS_Early.B 8062.JPG,Potato___Early_blight:::167.0,65,Early blight,0,0,Early blight,1.0,True,1.0,2.2887272e-14,4.3850825e-08
+752,Potato___Early_blight/c53d85d7-bddb-422b-955c-6842cce9a927___RS_Early.B 7253.JPG,Potato___Early_blight:::78.0,686,Early blight,0,0,Early blight,0.9963695,True,0.9963695,4.7896718e-11,0.0036305026
+756,Potato___Early_blight/c5a12e34-99ea-443e-a67e-3f2651508773___RS_Early.B 7647.JPG,Potato___Early_blight:::126.0,545,Early blight,0,0,Early blight,0.99864024,True,0.99864024,4.616271e-09,0.0013597544
+760,Potato___Early_blight/c5dc57d8-9a0d-4046-9eb4-b9db2f720a47___RS_Early.B 7047.JPG,Potato___Early_blight:::51.0,181,Early blight,0,0,Early blight,0.9999918,True,0.9999918,3.4346215e-08,8.246926e-06
+762,Potato___Early_blight/c653b79e-4f42-4a9e-8c5c-7a85483a3c29___RS_Early.B 9108.JPG,Potato___Early_blight:::243.0,576,Early blight,0,0,Early blight,0.9998596,True,0.9998596,1.1827689e-07,0.00014027394
+763,Potato___Early_blight/c7067769-af82-46d6-8f42-d7a184e3f59a___RS_Early.B 7916.JPG,Potato___Early_blight:::151.0,280,Early blight,0,0,Early blight,0.9998734,True,0.9998734,3.17703e-10,0.00012657617
+764,Potato___Early_blight/c71ad6f9-6258-4602-84dc-ecf75296672c___RS_Early.B 7525.JPG,Potato___Early_blight:::111.0,616,Early blight,0,0,Early blight,0.9913378,True,0.9913378,1.1983626e-06,0.008660994
+766,Potato___Early_blight/c74c801d-a6e5-44dc-a7e8-f3a5f39a300e___RS_Early.B 7864.JPG,Potato___Early_blight:::147.0,720,Early blight,0,0,Early blight,0.9999969,True,0.9999969,2.1989419e-11,3.1582745e-06
+773,Potato___Early_blight/c91060f7-f9dd-4930-ad0a-8a4a6bd803d2___RS_Early.B 7869.JPG,Potato___Early_blight:::147.0,720,Early blight,0,0,Early blight,0.99997437,True,0.99997437,1.2987446e-10,2.5680676e-05
+776,Potato___Early_blight/c9bff7de-c589-4ed2-92fe-cd9ca2a1df16___RS_Early.B 7846.JPG,Potato___Early_blight:::145.0,515,Early blight,0,0,Early blight,0.9994191,True,0.9994191,4.9318993e-09,0.00058086956
+787,Potato___Early_blight/cc63b147-ad2a-4bc1-aa05-a07b3c6b7761___RS_Early.B 7091.JPG,Potato___Early_blight:::57.0,115,Early blight,0,0,Early blight,0.9999939,True,0.9999939,3.6024466e-09,6.0426796e-06
+795,Potato___Early_blight/cf3169aa-b842-46ed-bb1a-3e02b6858c86___RS_Early.B 7566.JPG,Potato___Early_blight:::116.0,5,Early blight,0,0,Early blight,0.9999993,True,0.9999993,4.0704856e-11,6.8745913e-07
+797,Potato___Early_blight/cf761f3d-755a-42b2-83cb-729443246c6a___RS_Early.B 7319.JPG,Potato___Early_blight:::86.0,708,Early blight,0,0,Early blight,0.9999888,True,0.9999888,1.37456615e-08,1.1218055e-05
+798,Potato___Early_blight/cfa37804-6d71-45fe-bd88-c899b9534992___RS_Early.B 6673.JPG,Potato___Early_blight:::1.0,380,Early blight,0,0,Early blight,0.99984705,True,0.99984705,1.4082257e-06,0.00015151702
+812,Potato___Early_blight/d1625c19-c90f-4a5f-bfc8-cb406ad20753___RS_Early.B 8649.JPG,Potato___Early_blight:::213.0,272,Early blight,0,0,Early blight,0.9993413,True,0.9993413,4.8909874e-07,0.0006582084
+813,Potato___Early_blight/d1b4cb77-db0e-42db-b1c0-25d222844241___RS_Early.B 7130.JPG,Potato___Early_blight:::62.0,8,Early blight,0,0,Early blight,0.99999976,True,0.99999976,7.551797e-15,2.1541987e-07
+818,Potato___Early_blight/d32f991e-d1da-44a3-b3e0-2f99cc038900___RS_Early.B 6994.JPG,Potato___Early_blight:::44.0,367,Early blight,0,0,Early blight,0.9999254,True,0.9999254,2.6643573e-08,7.4593416e-05
+823,Potato___Early_blight/d4cd2357-1142-4f0c-8c44-201241a27573___RS_Early.B 9146.JPG,Potato___Early_blight:::245.0,177,Early blight,0,0,Early blight,0.98639244,True,0.98639244,9.704604e-10,0.013607528
+828,Potato___Early_blight/d59c5aa9-8d45-45db-be3e-0276e24641f5___RS_Early.B 7897.JPG,Potato___Early_blight:::150.0,325,Early blight,0,0,Early blight,0.9999857,True,0.9999857,1.6233036e-12,1.4362672e-05
+829,Potato___Early_blight/d5c51ec6-506e-4b85-b774-66f6a5493c90___RS_Early.B 7071.JPG,Potato___Early_blight:::55.0,76,Early blight,0,0,Early blight,0.9999256,True,0.9999256,3.2700353e-08,7.434182e-05
+830,Potato___Early_blight/d6ffc732-27cc-4391-9820-be9d386fb245___RS_Early.B 7032.JPG,Potato___Early_blight:::49.0,371,Early blight,0,0,Early blight,0.99999976,True,0.99999976,6.4619705e-11,1.8826583e-07
+832,Potato___Early_blight/d825093a-2bd7-458d-a9a1-036db6c08dec___RS_Early.B 9018.JPG,Potato___Early_blight:::239.0,148,Early blight,0,0,Early blight,0.9992061,True,0.9992061,4.419676e-07,0.0007934773
+834,Potato___Early_blight/d84ba2ee-6ef5-45b7-a15a-b677b99cd3f6___RS_Early.B 6772.JPG,Potato___Early_blight:::13.0,192,Early blight,0,0,Early blight,0.99999845,True,0.99999845,9.842651e-10,1.5474427e-06
+842,Potato___Early_blight/d97f6469-bef9-4276-b918-efb1a1859fb7___RS_Early.B 6958.JPG,Potato___Early_blight:::39.0,139,Early blight,0,0,Early blight,0.99999404,True,0.99999404,7.8787026e-11,6.0017373e-06
+856,Potato___Early_blight/dbe05365-9166-45f7-94cf-cefca787215a___RS_Early.B 9144.JPG,Potato___Early_blight:::245.0,177,Early blight,0,0,Early blight,0.9235682,True,0.9235682,5.3034737e-09,0.07643186
+857,Potato___Early_blight/dbee10d3-333b-4c62-aa90-23c1f859519c___RS_Early.B 7252.JPG,Potato___Early_blight:::78.0,686,Early blight,0,0,Early blight,0.9888232,True,0.9888232,7.0869244e-09,0.0111768255
+861,Potato___Early_blight/dc3e6480-10c2-429b-bd9a-b8dd7d538594___RS_Early.B 8061.JPG,Potato___Early_blight:::167.0,65,Early blight,0,0,Early blight,0.99999654,True,0.99999654,1.4521505e-11,3.4937705e-06
+862,Potato___Early_blight/dc6516c4-a74c-465f-85a1-55608ee518da___RS_Early.B 8843.JPG,Potato___Early_blight:::227.0,514,Early blight,0,0,Early blight,0.9999982,True,0.9999982,1.06373826e-10,1.7912647e-06
+867,Potato___Early_blight/dd1e0739-c899-4c1e-99c8-fd83a6d55694___RS_Early.B 7862.JPG,Potato___Early_blight:::147.0,720,Early blight,0,0,Early blight,0.99902904,True,0.99902904,1.9351413e-08,0.0009709515
+868,Potato___Early_blight/dd875158-7897-4f5d-ada1-46e7e382ea96___RS_Early.B 7912.JPG,Potato___Early_blight:::151.0,280,Early blight,0,0,Early blight,0.9997217,True,0.9997217,1.4169848e-09,0.00027831685
+877,Potato___Early_blight/df7e4d39-fb74-4e6d-9d32-04d7d2165135___RS_Early.B 6700.JPG,Potato___Early_blight:::4.0,50,Early blight,0,0,Early blight,0.9999937,True,0.9999937,1.6111316e-13,6.2712325e-06
+878,Potato___Early_blight/e0042931-92f3-4527-b292-872075f4261d___RS_Early.B 7203.JPG,Potato___Early_blight:::72.0,18,Early blight,0,0,Early blight,0.99991965,True,0.99991965,2.921386e-10,8.032106e-05
+879,Potato___Early_blight/e00d7014-a909-4d98-892b-da96a2be9a2e___RS_Early.B 7535.JPG,Potato___Early_blight:::113.0,467,Early blight,0,0,Early blight,0.99992347,True,0.99992347,2.2947288e-06,7.42492e-05
+900,Potato___Early_blight/e57ca76e-a4c3-40f2-a673-9f48b3b357ae___RS_Early.B 7539.JPG,Potato___Early_blight:::113.0,467,Early blight,0,0,Early blight,0.9999962,True,0.9999962,1.0368091e-08,3.8138314e-06
+905,Potato___Early_blight/e6d543a1-8e5e-4709-9329-b93d63f52edf___RS_Early.B 8324.JPG,Potato___Early_blight:::189.0,328,Early blight,0,0,Early blight,0.9999503,True,0.9999503,4.7333002e-11,4.976211e-05
+921,Potato___Early_blight/ecf9d01d-b97f-4cf8-99e5-7036bd91b5d1___RS_Early.B 8650.JPG,Potato___Early_blight:::213.0,272,Early blight,0,0,Early blight,0.9999932,True,0.9999932,4.2188066e-09,6.7894484e-06
+924,Potato___Early_blight/ed78ac4f-ce50-4de8-b508-ad07b9d99176___RS_Early.B 7313.JPG,Potato___Early_blight:::86.0,708,Early blight,0,0,Early blight,0.95995885,True,0.95995885,0.004332055,0.035709098
+925,Potato___Early_blight/edc5f476-dd30-4fab-a8a1-71faf6210420___RS_Early.B 7315.JPG,Potato___Early_blight:::86.0,708,Early blight,0,0,Early blight,0.9899843,True,0.9899843,0.00021229433,0.009803378
+926,Potato___Early_blight/ede5199d-4bf1-4bd0-a460-2168350ed05a___RS_Early.B 8773.JPG,Potato___Early_blight:::221.0,245,Early blight,0,0,Early blight,0.9989945,True,0.9989945,8.848862e-05,0.0009169933
+934,Potato___Early_blight/efb6e5e5-d83c-4634-a9f6-3f2332713497___RS_Early.B 6788.JPG,Potato___Early_blight:::15.0,156,Early blight,0,0,Early blight,0.99996483,True,0.99996483,4.4376733e-12,3.51675e-05
+937,Potato___Early_blight/f0a1af30-47b5-430b-b563-ef9a32a55dc7___RS_Early.B 6781.JPG,Potato___Early_blight:::14.0,84,Early blight,0,0,Early blight,0.99997795,True,0.99997795,3.723244e-11,2.2056025e-05
+947,Potato___Early_blight/f217f3ba-56fa-4f97-bf9a-07697e08e845___RS_Early.B 9161.JPG,Potato___Early_blight:::246.0,310,Early blight,0,0,Early blight,0.9999821,True,0.9999821,8.33377e-09,1.7878148e-05
+950,Potato___Early_blight/f2e7be26-b7d3-4e99-8630-8b1650192b02___RS_Early.B 7275.JPG,Potato___Early_blight:::81.0,15,Early blight,0,0,Early blight,0.94373196,True,0.94373196,0.039812528,0.016455507
+953,Potato___Early_blight/f3483bdf-7adf-40fe-b478-044b7c9daff2___RS_Early.B 7034.JPG,Potato___Early_blight:::49.0,371,Early blight,0,0,Early blight,0.99999404,True,0.99999404,1.3568899e-10,5.985476e-06
+956,Potato___Early_blight/f400079a-ff67-45c2-8a50-5c5b1e08dc25___RS_Early.B 8491.JPG,Potato___Early_blight:::201.0,116,Early blight,0,0,Early blight,0.9523914,True,0.9523914,3.732155e-11,0.047608666
+960,Potato___Early_blight/f5ec7cce-c3cc-4b4a-b716-d70175b1dcd2___RS_Early.B 7520.JPG,Potato___Early_blight:::111.0,616,Early blight,0,0,Early blight,0.9997702,True,0.9997702,5.7695844e-09,0.0002297975
+961,Potato___Early_blight/f5fca019-b28f-4000-9d5e-b0b5fd061304___RS_Early.B 7503.JPG,Potato___Early_blight:::109.0,82,Early blight,0,0,Early blight,0.99999964,True,0.99999964,2.7402752e-11,4.0864927e-07
+963,Potato___Early_blight/f6d020f8-8578-4c96-afc2-a1e97adb1ea9___RS_Early.B 7521.JPG,Potato___Early_blight:::111.0,616,Early blight,0,0,Early blight,0.9993468,True,0.9993468,5.244235e-07,0.00065277464
+964,Potato___Early_blight/f6d8c094-970c-41c5-9f5d-3ded7c8f7b15___RS_Early.B 6846.JPG,Potato___Early_blight:::24.0,12,Early blight,0,0,Early blight,0.99996305,True,0.99996305,6.1256236e-07,3.640918e-05
+972,Potato___Early_blight/f8b57e69-5902-4253-8404-11811ecf13e8___RS_Early.B 6995.JPG,Potato___Early_blight:::44.0,367,Early blight,0,0,Early blight,0.9999989,True,0.9999989,4.0449996e-10,1.0358849e-06
+989,Potato___Early_blight/fc87399a-b45c-4b0f-a6c9-54f0e4f9d3c5___RS_Early.B 7277.JPG,Potato___Early_blight:::81.0,15,Early blight,0,0,Early blight,0.9907232,True,0.9907232,0.0074261623,0.0018506532
+992,Potato___Early_blight/fd5b1e1f-48a8-42bd-82b5-cf762504708b___RS_Early.B 8149.JPG,Potato___Early_blight:::174.0,26,Early blight,0,0,Early blight,0.9999714,True,0.9999714,7.5113793e-10,2.8656706e-05
+997,Potato___Early_blight/fe2a7818-f2ec-4255-93f0-586c88a41624___RS_Early.B 7043.JPG,Potato___Early_blight:::51.0,181,Early blight,0,0,Early blight,0.9999634,True,0.9999634,2.792821e-10,3.6548594e-05
+999,Potato___Early_blight/ffef8a3b-3e8a-4c24-a27e-64c41708f7a0___RS_Early.B 7132.JPG,Potato___Early_blight:::62.0,8,Early blight,0,0,Early blight,0.9997396,True,0.9997396,1.2269428e-08,0.00026034846
+1000,Potato___Late_blight/0051e5e8-d1c4-4a84-bf3a-a426cdad6285___RS_LB 4640.JPG,Potato___Late_blight:::176.0,1000,Late blight,2,2,Late blight,1.0,True,2.1510038e-10,1.1690886e-09,1.0
+1001,Potato___Late_blight/00695906-210d-4a9d-822e-986a17384115___RS_LB 4026.JPG,Potato___Late_blight:::121.0,1001,Late blight,2,2,Late blight,0.72572386,True,1.2442665e-06,0.27427492,0.72572386
+1003,Potato___Late_blight/0085ef03-aec3-431a-99a1-de286e10c0cf___RS_LB 2949.JPG,Potato___Late_blight:::55.0,1003,Late blight,2,2,Late blight,0.9999995,True,1.7893456e-07,2.7679582e-07,0.9999995
+1015,Potato___Late_blight/031672c9-bf0a-46bf-8b52-d7cdc067612e___RS_LB 5019.JPG,Potato___Late_blight:::220.0,1015,Late blight,2,2,Late blight,0.99999285,True,2.9172236e-06,4.328201e-06,0.99999285
+1019,Potato___Late_blight/03bab48b-962b-4c08-bc98-da95237d20ac___RS_LB 3190.JPG,Potato___Late_blight:::79.0,1019,Late blight,2,2,Late blight,0.9999727,True,3.2911173e-06,2.3983439e-05,0.9999727
+1023,Potato___Late_blight/04bbcc55-93d3-4a19-9137-8de036a8a4db___RS_LB 2647.JPG,Potato___Late_blight:::18.0,1023,Late blight,2,2,Late blight,0.9999268,True,1.1987562e-09,7.3153686e-05,0.9999268
+1027,Potato___Late_blight/051089cf-e083-4fdb-9256-aac12b8a55d2___RS_LB 4078.JPG,Potato___Late_blight:::129.0,1027,Late blight,2,2,Late blight,0.9995473,True,3.3079657e-05,0.00041958218,0.9995473
+1028,Potato___Late_blight/0525ac6e-1d1f-4866-89bd-af4b8ba9c46b___RS_LB 4814.JPG,Potato___Late_blight:::194.0,1028,Late blight,2,2,Late blight,0.99999547,True,4.536278e-06,1.255352e-08,0.99999547
+1032,Potato___Late_blight/05a51957-779c-4a2f-bf2a-d1fb03947793___RS_LB 4772.JPG,Potato___Late_blight:::189.0,1032,Late blight,2,2,Late blight,0.9999976,True,2.271511e-06,6.54721e-08,0.9999976
+1037,Potato___Late_blight/073a7489-b8dd-4efc-8393-7f024fe8542a___RS_LB 2617.JPG,Potato___Late_blight:::15.0,1037,Late blight,2,2,Late blight,0.9924523,True,3.5268095e-06,0.0075441473,0.9924523
+1040,Potato___Late_blight/08ce9666-2dda-4fa8-8d58-55bb9fa19484___RS_LB 3318.JPG,Potato___Late_blight:::96.0,1040,Late blight,2,1,Healthy,0.99690396,False,1.952978e-05,0.99690396,0.003076453
+1045,Potato___Late_blight/09fa42e4-1736-494e-8c46-50c6900586d6___RS_LB 5212.JPG,Potato___Late_blight:::236.0,1045,Late blight,2,2,Late blight,0.9921136,True,1.2144289e-05,0.007874208,0.9921136
+1046,Potato___Late_blight/0acdc2b2-0dde-4073-8542-6fca275ab974___RS_LB 4857.JPG,Potato___Late_blight:::199.0,1046,Late blight,2,2,Late blight,0.99956626,True,0.00042501392,8.722582e-06,0.99956626
+1051,Potato___Late_blight/0d8346e1-4624-4979-84e6-1353ca59007a___RS_LB 4079.JPG,Potato___Late_blight:::129.0,1027,Late blight,2,2,Late blight,0.983961,True,0.013712972,0.0023259588,0.983961
+1061,Potato___Late_blight/0fe7786d-0e2f-4705-839d-898f1d9214b0___RS_LB 2836.JPG,Potato___Late_blight:::41.0,1061,Late blight,2,1,Healthy,0.86273396,False,6.5330796e-06,0.86273396,0.13725954
+1062,Potato___Late_blight/108aa677-2b51-4d8b-8533-40fba50a275d___RS_LB 3046.JPG,Potato___Late_blight:::65.0,1062,Late blight,2,2,Late blight,0.9999995,True,4.893331e-07,1.8629276e-09,0.9999995
+1066,Potato___Late_blight/12d72127-7880-4481-b3c6-caff04116a86___RS_LB 2632.JPG,Potato___Late_blight:::17.0,1066,Late blight,2,2,Late blight,0.92606163,True,1.317665e-05,0.07392523,0.92606163
+1076,Potato___Late_blight/1531198a-c611-47ee-af7d-7b124b863870___RS_LB 4793.JPG,Potato___Late_blight:::192.0,1076,Late blight,2,2,Late blight,0.96149385,True,0.036204938,0.0023011966,0.96149385
+1079,Potato___Late_blight/16e37160-9dca-4110-a914-955304e7daf5___RS_LB 3033.JPG,Potato___Late_blight:::63.0,1079,Late blight,2,2,Late blight,0.99999976,True,2.8608312e-07,2.359165e-09,0.99999976
+1080,Potato___Late_blight/1736a728-bae9-4133-bfca-60a7c3b6382c___RS_LB 4855.JPG,Potato___Late_blight:::199.0,1046,Late blight,2,2,Late blight,0.9970823,True,7.771414e-06,0.0029099497,0.9970823
+1091,Potato___Late_blight/1a146bf4-5696-4e19-842e-9e0e1ac7ac6d___RS_LB 5023.JPG,Potato___Late_blight:::220.0,1015,Late blight,2,2,Late blight,0.999998,True,1.9421677e-06,8.219144e-08,0.999998
+1096,Potato___Late_blight/1a6fc494-81dd-4649-ad8d-a5a6e58a2aa7___RS_LB 2618.JPG,Potato___Late_blight:::15.0,1037,Late blight,2,2,Late blight,0.9999685,True,1.4832639e-06,3.0042713e-05,0.9999685
+1099,Potato___Late_blight/1b8ae46e-1202-4715-8ad1-fd18046c42d3___RS_LB 3880.JPG,Potato___Late_blight:::105.0,1099,Late blight,2,2,Late blight,0.99999774,True,2.1693006e-06,1.6816593e-07,0.99999774
+1102,Potato___Late_blight/1c6412c9-45ce-4814-af8d-274f4e3c9c4e___RS_LB 2746.JPG,Potato___Late_blight:::28.0,1102,Late blight,2,2,Late blight,0.987204,True,0.00012743766,0.012668529,0.987204
+1103,Potato___Late_blight/1c6ec55e-182e-4b7c-b416-07029edfc970___RS_LB 3950.JPG,Potato___Late_blight:::112.0,1103,Late blight,2,2,Late blight,0.9991412,True,7.931872e-05,0.0007794346,0.9991412
+1107,Potato___Late_blight/1d05837e-11e4-40a4-8bd5-cfe5ad67365a___RS_LB 5428.JPG,Potato___Late_blight:::247.0,1107,Late blight,2,2,Late blight,0.9999999,True,2.1972682e-10,1.3167438e-07,0.9999999
+1110,Potato___Late_blight/1dc41475-aa79-43f1-8648-0c8733d246ca___RS_LB 3319.JPG,Potato___Late_blight:::96.0,1040,Late blight,2,1,Healthy,0.99083155,False,0.0002195802,0.99083155,0.008948809
+1112,Potato___Late_blight/1e1fde7a-c535-49fd-9670-629f7fb9cb3d___RS_LB 3949.JPG,Potato___Late_blight:::112.0,1103,Late blight,2,2,Late blight,0.97672343,True,0.02180797,0.0014686446,0.97672343
+1125,Potato___Late_blight/224d9d63-c097-4142-b1a6-56f88a7bae2e___RS_LB 2630.JPG,Potato___Late_blight:::17.0,1066,Late blight,2,2,Late blight,0.9998977,True,7.636352e-05,2.5856205e-05,0.9998977
+1132,Potato___Late_blight/23ad201a-469e-4687-9321-7329bf747992___RS_LB 4990.JPG,Potato___Late_blight:::216.0,1132,Late blight,2,2,Late blight,0.8251964,True,6.0524786e-07,0.17480305,0.8251964
+1136,Potato___Late_blight/24482fe2-5139-4f73-909e-9ea4a3d8bf5d___RS_LB 4733.JPG,Potato___Late_blight:::184.0,1136,Late blight,2,2,Late blight,0.9997546,True,0.00024513606,2.3065027e-07,0.9997546
+1142,Potato___Late_blight/259a9b63-d100-43bd-b611-1c707b9e8842___RS_LB 4562.JPG,Potato___Late_blight:::172.0,1142,Late blight,2,2,Late blight,1.0,True,2.3641795e-09,1.5506322e-09,1.0
+1146,Potato___Late_blight/267d6db0-95db-4945-a6b0-bf05b11ef8ff___RS_LB 3231.JPG,Potato___Late_blight:::85.0,1146,Late blight,2,2,Late blight,0.9999473,True,1.760492e-06,5.085267e-05,0.9999473
+1147,Potato___Late_blight/2717d9f6-68a9-44ca-b290-0311a5356621___RS_LB 4564.JPG,Potato___Late_blight:::172.0,1142,Late blight,2,2,Late blight,0.9999964,True,1.4867432e-07,3.4417992e-06,0.9999964
+1155,Potato___Late_blight/29ad1bd3-9eca-4975-97b9-80d497a62811___RS_LB 2847.JPG,Potato___Late_blight:::43.0,1155,Late blight,2,2,Late blight,0.9999999,True,1.1537054e-07,5.2569935e-11,0.9999999
+1159,Potato___Late_blight/29dafc9e-eb0f-4f3b-99ab-a617b8163e50___RS_LB 3052.JPG,Potato___Late_blight:::65.0,1062,Late blight,2,2,Late blight,1.0,True,4.1920445e-09,9.574954e-09,1.0
+1162,Potato___Late_blight/2a52ba17-febc-49b9-b5ab-52a500d387de___RS_LB 2621.JPG,Potato___Late_blight:::15.0,1037,Late blight,2,2,Late blight,0.99962866,True,0.00019589104,0.00017541635,0.99962866
+1163,Potato___Late_blight/2addf5f2-acc5-448c-88a1-fe357d9aa9ac___RS_LB 4736.JPG,Potato___Late_blight:::184.0,1136,Late blight,2,2,Late blight,0.86742556,True,0.13257305,1.3363898e-06,0.86742556
+1167,Potato___Late_blight/2b974785-090d-4dae-81a2-ce3ebc2a1c68___RS_LB 4634.JPG,Potato___Late_blight:::176.0,1000,Late blight,2,2,Late blight,1.0,True,7.983543e-09,7.45084e-09,1.0
+1171,Potato___Late_blight/2c3eddb8-f475-42ce-af72-81271630ba07___RS_LB 4991.JPG,Potato___Late_blight:::216.0,1132,Late blight,2,2,Late blight,0.68408585,True,6.33954e-05,0.31585082,0.68408585
+1174,Potato___Late_blight/2e18248f-e251-44c0-b9a5-a198455f43ee___RS_LB 4858.JPG,Potato___Late_blight:::199.0,1046,Late blight,2,2,Late blight,0.9996196,True,1.4974629e-06,0.00037883123,0.9996196
+1180,Potato___Late_blight/2f6382f7-12fc-4309-b7db-b034b8165c67___RS_LB 4955.JPG,Potato___Late_blight:::211.0,1180,Late blight,2,2,Late blight,0.99998724,True,1.2645657e-05,7.0530554e-08,0.99998724
+1181,Potato___Late_blight/2f76c068-ebba-499d-8819-2d12bde41695___RS_LB 3232.JPG,Potato___Late_blight:::85.0,1146,Late blight,2,2,Late blight,0.99991906,True,8.084204e-05,1.7124111e-07,0.99991906
+1183,Potato___Late_blight/2f8e6ae7-f6ac-4bab-992b-82e3c51cf476___RS_LB 2743.JPG,Potato___Late_blight:::28.0,1102,Late blight,2,2,Late blight,0.9965718,True,0.003419008,9.222104e-06,0.9965718
+1187,Potato___Late_blight/3112e625-f1d9-428b-a77e-23c6f28e44f8___RS_LB 3035.JPG,Potato___Late_blight:::63.0,1079,Late blight,2,2,Late blight,1.0,True,2.2390516e-09,1.3093439e-10,1.0
+1194,Potato___Late_blight/3221ccec-f264-4046-8252-77a8a357562b___RS_LB 4637.JPG,Potato___Late_blight:::176.0,1000,Late blight,2,2,Late blight,0.9999224,True,7.601046e-09,7.759595e-05,0.9999224
+1200,Potato___Late_blight/33938ff2-ee2c-4571-96dd-6229a0cb4e0c___RS_LB 5184.JPG,Potato___Late_blight:::233.0,1200,Late blight,2,2,Late blight,0.6814158,True,0.00016339315,0.31842086,0.6814158
+1205,Potato___Late_blight/350662fe-0ebf-4e6b-9ff9-6ceaf9d22067___RS_LB 3877.JPG,Potato___Late_blight:::105.0,1099,Late blight,2,2,Late blight,0.99262094,True,0.00066411716,0.006714929,0.99262094
+1209,Potato___Late_blight/357bfc61-bb46-4e77-b9eb-eafdd3af7f6f___RS_LB 3082.JPG,Potato___Late_blight:::70.0,1209,Late blight,2,2,Late blight,0.9999989,True,1.3957545e-07,1.0068859e-06,0.9999989
+1213,Potato___Late_blight/36d2885d-0bc7-4346-8a13-383e1533a68c___RS_LB 5098.JPG,Potato___Late_blight:::225.0,1213,Late blight,2,2,Late blight,0.9999943,True,1.088038e-06,4.7012236e-06,0.9999943
+1217,Potato___Late_blight/37075adc-dd51-4a5b-8a6c-0649cb98516b___RS_LB 2678.JPG,Potato___Late_blight:::21.0,1217,Late blight,2,2,Late blight,0.99997425,True,2.3580234e-05,2.1414473e-06,0.99997425
+1219,Potato___Late_blight/37ac120b-240a-42fc-839c-90c6dea13d85___RS_LB 5214.JPG,Potato___Late_blight:::236.0,1045,Late blight,2,2,Late blight,0.99951124,True,0.000343143,0.00014557732,0.99951124
+1224,Potato___Late_blight/38c1c136-d91d-4527-aa8f-623a574a41d9___RS_LB 3042.JPG,Potato___Late_blight:::64.0,1224,Late blight,2,2,Late blight,1.0,True,1.01410866e-10,3.9001535e-10,1.0
+1232,Potato___Late_blight/3c20c90a-788c-4d06-acdb-107f695d901b___RS_LB 4856.JPG,Potato___Late_blight:::199.0,1046,Late blight,2,2,Late blight,0.99999905,True,6.2692305e-07,3.128253e-07,0.99999905
+1238,Potato___Late_blight/3e379b4f-29dd-4f14-86e6-11fa37cf3ae9___RS_LB 4789.JPG,Potato___Late_blight:::192.0,1076,Late blight,2,2,Late blight,0.6298345,True,0.34525305,0.02491248,0.6298345
+1245,Potato___Late_blight/3f624c56-6bd1-4e7e-8fcd-d6b4480abe12___RS_LB 5215.JPG,Potato___Late_blight:::236.0,1045,Late blight,2,2,Late blight,0.99603695,True,0.003405614,0.00055745954,0.99603695
+1257,Potato___Late_blight/42b19bb3-68b6-4c46-a626-f7480718360a___RS_LB 4686.JPG,Potato___Late_blight:::179.0,1257,Late blight,2,2,Late blight,0.9999993,True,7.069887e-07,2.3660462e-08,0.9999993
+1264,Potato___Late_blight/4358aa91-bce4-4788-a39f-1e1e4810bd51___RS_LB 3047.JPG,Potato___Late_blight:::65.0,1062,Late blight,2,2,Late blight,1.0,True,6.0440097e-09,2.0055078e-09,1.0
+1267,Potato___Late_blight/440adc9e-3f21-4373-ab9a-ed003c3588f3___RS_LB 4152.JPG,Potato___Late_blight:::141.0,1267,Late blight,2,2,Late blight,0.99908984,True,7.278785e-05,0.00083736324,0.99908984
+1275,Potato___Late_blight/465669d7-b75c-4aab-8ccc-af3566baf2e3___RS_LB 4985.JPG,Potato___Late_blight:::216.0,1132,Late blight,2,2,Late blight,0.9999902,True,2.113871e-07,9.586863e-06,0.9999902
+1276,Potato___Late_blight/4664efe7-50ae-4a32-b818-2ec7f3881471___RS_LB 4478.JPG,Potato___Late_blight:::166.0,1276,Late blight,2,2,Late blight,0.9996809,True,0.00031207764,7.031872e-06,0.9996809
+1277,Potato___Late_blight/468629f7-6ca2-4823-9a39-d42b4d92c4bb___RS_LB 5312.JPG,Potato___Late_blight:::245.0,1277,Late blight,2,2,Late blight,0.9992675,True,5.3385156e-05,0.0006790959,0.9992675
+1291,Potato___Late_blight/4bccc3ae-4246-48f8-9c07-f4a1d5856314___RS_LB 2760.JPG,Potato___Late_blight:::30.0,1291,Late blight,2,2,Late blight,0.6771157,True,0.00082309847,0.32206124,0.6771157
+1296,Potato___Late_blight/4ce7142d-29a5-4fa0-8559-f9a2e6a3f62d___RS_LB 3189.JPG,Potato___Late_blight:::79.0,1019,Late blight,2,2,Late blight,0.9999919,True,8.139452e-06,6.842999e-09,0.9999919
+1299,Potato___Late_blight/4d56ef9d-bc69-489c-92de-d2fad01d762d___RS_LB 3890.JPG,Potato___Late_blight:::107.0,1299,Late blight,2,2,Late blight,0.9993718,True,7.4278825e-05,0.0005540135,0.9993718
+1300,Potato___Late_blight/4d96b41e-8e2e-4a0d-b9a2-0ab8456e4074___RS_LB 3893.JPG,Potato___Late_blight:::107.0,1299,Late blight,2,2,Late blight,0.99002576,True,4.2799356e-06,0.009969949,0.99002576
+1304,Potato___Late_blight/4f41de6a-c118-4296-a753-963d1427323c___RS_LB 4561.JPG,Potato___Late_blight:::172.0,1142,Late blight,2,2,Late blight,0.99999905,True,8.419734e-07,1.0079154e-07,0.99999905
+1308,Potato___Late_blight/51a85617-5433-4a07-b822-fa1975cf76b1___RS_LB 4778.JPG,Potato___Late_blight:::190.0,1308,Late blight,2,2,Late blight,0.99992156,True,7.426159e-05,4.1282196e-06,0.99992156
+1309,Potato___Late_blight/51eb7a7a-99b4-47c4-be2f-2de9f4e5e985___RS_LB 5182.JPG,Potato___Late_blight:::233.0,1200,Late blight,2,2,Late blight,0.6130033,True,0.0031732,0.3838235,0.6130033
+1310,Potato___Late_blight/520c0e9a-1ba4-44fa-aa60-dcdf018a00b3___RS_LB 2850.JPG,Potato___Late_blight:::43.0,1155,Late blight,2,2,Late blight,1.0,True,9.9526824e-11,1.1093838e-09,1.0
+1313,Potato___Late_blight/525c5249-eccb-4c23-b5b7-e9d103857432___RS_LB 4077.JPG,Potato___Late_blight:::129.0,1027,Late blight,2,2,Late blight,0.9641783,True,0.0004957837,0.035325896,0.9641783
+1317,Potato___Late_blight/531a9b98-e034-4a76-81f0-55f597552f6a___RS_LB 5021.JPG,Potato___Late_blight:::220.0,1015,Late blight,2,2,Late blight,0.9999976,True,1.1028574e-06,1.3257774e-06,0.9999976
+1318,Potato___Late_blight/53367bb0-3f38-4c90-a71d-05592341e4aa___RS_LB 4149.JPG,Potato___Late_blight:::141.0,1267,Late blight,2,2,Late blight,0.9999436,True,4.397945e-07,5.592664e-05,0.9999436
+1330,Potato___Late_blight/55c87fde-32cc-474c-a25a-1846d39aa6f4___RS_LB 2683.JPG,Potato___Late_blight:::21.0,1217,Late blight,2,2,Late blight,0.9999956,True,3.0015474e-06,1.4154557e-06,0.9999956
+1336,Potato___Late_blight/56aa566a-41be-4109-91bc-0cc99c385b7f___RS_LB 3843.JPG,Potato___Late_blight:::100.0,1336,Late blight,2,2,Late blight,0.99999976,True,6.1997536e-09,2.7991663e-07,0.99999976
+1341,Potato___Late_blight/57a137da-7424-4a9d-9e28-bce63decbdcf___RS_LB 2761.JPG,Potato___Late_blight:::30.0,1291,Late blight,2,2,Late blight,0.992153,True,0.0037576156,0.0040893904,0.992153
+1360,Potato___Late_blight/5d392db5-bf54-41f4-b76b-e3935dfe0154___RS_LB 3133.JPG,Potato___Late_blight:::74.0,1360,Late blight,2,2,Late blight,0.99995935,True,4.061851e-05,2.1959977e-10,0.99995935
+1364,Potato___Late_blight/5e8203e5-b699-4d5a-acb5-08a5f06ee984___RS_LB 5291.JPG,Potato___Late_blight:::243.0,1364,Late blight,2,2,Late blight,0.99763954,True,7.758255e-08,0.0023604047,0.99763954
+1377,Potato___Late_blight/625cf166-4cb5-4e6f-ac94-1193698388f2___RS_LB 5427.JPG,Potato___Late_blight:::247.0,1107,Late blight,2,2,Late blight,1.0,True,1.3018472e-08,3.88854e-12,1.0
+1378,Potato___Late_blight/629303c0-a89e-4f67-9ac8-aa769cf3a163___RS_LB 3945.JPG,Potato___Late_blight:::112.0,1103,Late blight,2,2,Late blight,0.9999529,True,1.867512e-05,2.834594e-05,0.9999529
+1380,Potato___Late_blight/63490f84-88b0-4105-bb76-23990e98c692___RS_LB 3041.JPG,Potato___Late_blight:::64.0,1224,Late blight,2,2,Late blight,0.99999857,True,8.8526286e-07,6.2433986e-07,0.99999857
+1390,Potato___Late_blight/66473aff-3438-4a8c-8c05-5fed8a4255ae___RS_LB 4473.JPG,Potato___Late_blight:::166.0,1276,Late blight,2,2,Late blight,0.99998784,True,1.1411232e-05,7.00718e-07,0.99998784
+1391,Potato___Late_blight/668455c6-f7cf-4dc3-a4a8-858e7d4b55c9___RS_LB 3878.JPG,Potato___Late_blight:::105.0,1099,Late blight,2,2,Late blight,0.9969585,True,5.2936464e-08,0.0030415666,0.9969585
+1394,Potato___Late_blight/68882ae5-79b6-4681-9e06-af8ae5999779___RS_LB 3952.JPG,Potato___Late_blight:::113.0,1394,Late blight,2,2,Late blight,0.9999603,True,1.0725965e-07,3.963145e-05,0.9999603
+1395,Potato___Late_blight/68decf28-de55-477f-9435-56cda245a7ca___RS_LB 3195.JPG,Potato___Late_blight:::79.0,1019,Late blight,2,2,Late blight,0.99999964,True,2.1883267e-07,1.257318e-07,0.99999964
+1399,Potato___Late_blight/6a687e1b-15c3-4752-b428-e14cbe85feab___RS_LB 2803.JPG,Potato___Late_blight:::36.0,1399,Late blight,2,1,Healthy,0.99592847,False,1.1170143e-06,0.99592847,0.0040703802
+1416,Potato___Late_blight/6f88dbd4-3e54-47ae-850a-0e9c7d9d700d___RS_LB 4737.JPG,Potato___Late_blight:::184.0,1136,Late blight,2,2,Late blight,0.9995192,True,0.0004792906,1.3749498e-06,0.9995192
+1418,Potato___Late_blight/6fc1834e-7909-4177-9480-6cd9f23109b4___RS_LB 4023.JPG,Potato___Late_blight:::121.0,1001,Late blight,2,2,Late blight,0.94263524,True,1.13146195e-08,0.057364736,0.94263524
+1421,Potato___Late_blight/709bddcf-5c54-4fad-8a22-890c00e839a4___RS_LB 4732.JPG,Potato___Late_blight:::184.0,1136,Late blight,2,2,Late blight,0.9999143,True,5.118671e-05,3.4553108e-05,0.9999143
+1423,Potato___Late_blight/7153262e-7692-441e-9677-056a349d62b8___RS_LB 4813.JPG,Potato___Late_blight:::194.0,1028,Late blight,2,2,Late blight,0.99725276,True,0.002747256,2.0948342e-08,0.99725276
+1431,Potato___Late_blight/727dd407-7a8b-4edb-9697-726ae947bd63___RS_LB 2646.JPG,Potato___Late_blight:::18.0,1023,Late blight,2,2,Late blight,0.99999964,True,3.5803824e-09,3.96578e-07,0.99999964
+1443,Potato___Late_blight/74ee080b-cad8-4090-9f2a-07411eb8481a___RS_LB 4956.JPG,Potato___Late_blight:::211.0,1180,Late blight,2,2,Late blight,0.9999938,True,1.5685855e-07,6.0283355e-06,0.9999938
+1450,Potato___Late_blight/764311f2-6fd3-424d-aabc-9ad013a41997___RS_LB 3136.JPG,Potato___Late_blight:::74.0,1360,Late blight,2,2,Late blight,1.0,True,2.0652909e-08,1.0086276e-08,1.0
+1457,Potato___Late_blight/7774658c-0dcb-4b7c-a1fa-573de03373dd___RS_LB 3135.JPG,Potato___Late_blight:::74.0,1360,Late blight,2,2,Late blight,0.99999344,True,1.4969418e-06,5.0011595e-06,0.99999344
+1477,Potato___Late_blight/7ce28b45-467c-4962-a030-f621b4bc76a8___RS_LB 2644.JPG,Potato___Late_blight:::18.0,1023,Late blight,2,2,Late blight,0.9992854,True,5.658931e-07,0.00071405794,0.9992854
+1478,Potato___Late_blight/7d885e39-d832-473f-bf81-c22855e481c3___RS_LB 3946.JPG,Potato___Late_blight:::112.0,1103,Late blight,2,2,Late blight,0.9992299,True,0.0007694887,5.361693e-07,0.9992299
+1481,Potato___Late_blight/7e1b19fc-c79d-4898-9e69-9843dd8aa1b6___RS_LB 3137.JPG,Potato___Late_blight:::74.0,1360,Late blight,2,2,Late blight,0.9999925,True,6.777275e-06,6.791214e-07,0.9999925
+1484,Potato___Late_blight/7ec28081-7b26-4519-a406-48ff4edb69ea___RS_LB 2622.JPG,Potato___Late_blight:::15.0,1037,Late blight,2,2,Late blight,0.9999356,True,6.442095e-05,3.6864183e-08,0.9999356
+1490,Potato___Late_blight/80a20af8-9759-4c07-8d0c-d48edc9925c6___RS_LB 5289.JPG,Potato___Late_blight:::243.0,1364,Late blight,2,2,Late blight,0.96757877,True,2.9944331e-07,0.032420907,0.96757877
+1492,Potato___Late_blight/80e39105-97cd-4368-9e3a-b5498ae1c0a2___RS_LB 4474.JPG,Potato___Late_blight:::166.0,1276,Late blight,2,2,Late blight,0.99998283,True,1.5287018e-05,1.942633e-06,0.99998283
+1494,Potato___Late_blight/815516f8-6fb1-4f92-bdff-63349e5ee83f___RS_LB 3237.JPG,Potato___Late_blight:::85.0,1146,Late blight,2,2,Late blight,0.99999654,True,3.3449858e-06,1.02516864e-07,0.99999654
+1502,Potato___Late_blight/841a4e5a-7aa6-4b32-a2b2-436874a48fdb___RS_LB 4469.JPG,Potato___Late_blight:::165.0,1502,Late blight,2,2,Late blight,0.9936149,True,0.00030718185,0.0060779713,0.9936149
+1504,Potato___Late_blight/84e85005-c647-4381-8762-c487074c9571___RS_LB 5186.JPG,Potato___Late_blight:::233.0,1200,Late blight,2,2,Late blight,0.999918,True,1.5456922e-05,6.653328e-05,0.999918
+1506,Potato___Late_blight/8542cb42-d817-4850-b42f-1fa7083e37d9___RS_LB 4780.JPG,Potato___Late_blight:::190.0,1308,Late blight,2,2,Late blight,0.99905664,True,0.00089393195,4.948132e-05,0.99905664
+1519,Potato___Late_blight/889d5479-9d54-49b1-9aba-3af34e377592___RS_LB 2635.JPG,Potato___Late_blight:::17.0,1066,Late blight,2,2,Late blight,0.9683658,True,0.02967187,0.0019623043,0.9683658
+1521,Potato___Late_blight/891ddb02-a289-4d8e-8380-7568686b7a08___RS_LB 3193.JPG,Potato___Late_blight:::79.0,1019,Late blight,2,2,Late blight,0.99999654,True,3.2395803e-06,2.6846985e-07,0.99999654
+1544,Potato___Late_blight/8f93f47b-2ee7-482b-9e18-20af5eb98d79___RS_LB 4889.JPG,Potato___Late_blight:::203.0,1544,Late blight,2,2,Late blight,0.9484483,True,0.0065730987,0.044978645,0.9484483
+1545,Potato___Late_blight/9001b18c-b659-4c56-9dfb-0d0bf64a7b4a___RS_LB 4987.JPG,Potato___Late_blight:::216.0,1132,Late blight,2,1,Healthy,0.9069741,False,2.6090078e-05,0.9069741,0.09299985
+1556,Potato___Late_blight/929dd251-5fbb-406f-9313-a71e5f96b31c___RS_LB 4781.JPG,Potato___Late_blight:::190.0,1308,Late blight,2,2,Late blight,0.99975497,True,1.2012359e-05,0.00023293974,0.99975497
+1559,Potato___Late_blight/939a9a98-cbc9-4b83-bb47-395f26d7fddd___RS_LB 4293.JPG,Potato___Late_blight:::146.0,1559,Late blight,2,2,Late blight,0.99536645,True,0.004089672,0.0005438855,0.99536645
+1563,Potato___Late_blight/94ebce3c-2945-44a4-aa81-1abe8e4beea2___RS_LB 3953.JPG,Potato___Late_blight:::113.0,1394,Late blight,2,2,Late blight,0.9999932,True,3.6109452e-06,3.23654e-06,0.9999932
+1573,Potato___Late_blight/971ec52d-67e9-4438-80f6-a6aa32fdc946___RS_LB 3048.JPG,Potato___Late_blight:::65.0,1062,Late blight,2,2,Late blight,0.99990916,True,9.03446e-05,5.130824e-07,0.99990916
+1578,Potato___Late_blight/98a806fd-2839-4069-b40b-08522c34ccdc___RS_LB 3032.JPG,Potato___Late_blight:::63.0,1079,Late blight,2,2,Late blight,0.99895597,True,0.0010440691,3.4687552e-08,0.99895597
+1581,Potato___Late_blight/99064106-3789-4de4-b109-ebc83a20d94b___RS_LB 2757.JPG,Potato___Late_blight:::30.0,1291,Late blight,2,2,Late blight,0.99948454,True,1.2372483e-08,0.00051546417,0.99948454
+1584,Potato___Late_blight/9996efa6-219d-4f07-aa12-dc8ca40609b9___RS_LB 2840.JPG,Potato___Late_blight:::41.0,1061,Late blight,2,2,Late blight,0.99999416,True,5.4262773e-06,3.4852812e-07,0.99999416
+1588,Potato___Late_blight/9bdce182-987e-4996-8cc8-34694b4e24e9___RS_LB 2837.JPG,Potato___Late_blight:::41.0,1061,Late blight,2,1,Healthy,0.8686049,False,1.7152871e-06,0.8686049,0.13139343
+1591,Potato___Late_blight/9c3ad8d7-58cb-4e7d-85c0-22f5cf105906___RS_LB 4680.JPG,Potato___Late_blight:::179.0,1257,Late blight,2,2,Late blight,0.99992776,True,3.8610804e-05,3.3617154e-05,0.99992776
+1599,Potato___Late_blight/9e38f130-d8bb-4872-9e46-f43c7d0877c7___RS_LB 5096.JPG,Potato___Late_blight:::225.0,1213,Late blight,2,2,Late blight,0.9978161,True,0.0019828023,0.00020114132,0.9978161
+1601,Potato___Late_blight/9e979a65-61bf-4d07-a444-7c22ae1a58b1___RS_LB 4886.JPG,Potato___Late_blight:::203.0,1544,Late blight,2,2,Late blight,0.9999858,True,1.885568e-07,1.3953424e-05,0.9999858
+1606,Potato___Late_blight/a0622f86-c94d-4b59-9483-68c57dee81fa___RS_LB 4794.JPG,Potato___Late_blight:::192.0,1076,Late blight,2,2,Late blight,0.9997514,True,9.246656e-05,0.00015617839,0.9997514
+1612,Potato___Late_blight/a24f3bec-3fbb-461a-81ef-ab791ceb66e2___RS_LB 4818.JPG,Potato___Late_blight:::194.0,1028,Late blight,2,2,Late blight,0.9967108,True,0.0032886683,5.890421e-07,0.9967108
+1613,Potato___Late_blight/a2b27b82-4459-4dcb-a065-92a75f3c9c4b___RS_LB 5018.JPG,Potato___Late_blight:::220.0,1015,Late blight,2,2,Late blight,0.99989295,True,7.0481794e-05,3.6634512e-05,0.99989295
+1628,Potato___Late_blight/a6b27bfe-0e60-4984-98ca-af4b2316dfff___RS_LB 3881.JPG,Potato___Late_blight:::105.0,1099,Late blight,2,2,Late blight,0.99996424,True,1.1106415e-06,3.466623e-05,0.99996424
+1631,Potato___Late_blight/a74a91d8-1a9d-4fa8-bc4b-26a32635a84d___RS_LB 3840.JPG,Potato___Late_blight:::100.0,1336,Late blight,2,2,Late blight,0.99999607,True,3.6305653e-06,3.6077046e-07,0.99999607
+1635,Potato___Late_blight/a84f32fc-ec8a-42e9-9f43-9efcf6493199___RS_LB 4884.JPG,Potato___Late_blight:::203.0,1544,Late blight,2,2,Late blight,0.8214527,True,0.15145594,0.027091399,0.8214527
+1641,Potato___Late_blight/a9c8a264-33be-48f1-bd1d-2cc6c9c8e247___RS_LB 4888.JPG,Potato___Late_blight:::203.0,1544,Late blight,2,2,Late blight,0.5865237,True,0.40048832,0.012987992,0.5865237
+1642,Potato___Late_blight/a9d4290d-55a1-4a8d-83a8-5277a00e5fbc___RS_LB 4076.JPG,Potato___Late_blight:::129.0,1027,Late blight,2,2,Late blight,0.95560884,True,0.0013463931,0.04304469,0.95560884
+1643,Potato___Late_blight/aa246de3-c183-4133-b4a9-2eba3fe3ae56___RS_LB 2951.JPG,Potato___Late_blight:::55.0,1003,Late blight,2,2,Late blight,0.9999521,True,2.4815835e-08,4.7946018e-05,0.9999521
+1650,Potato___Late_blight/acd7a42b-15eb-40e4-823c-49eff6b4e95e___RS_LB 4636.JPG,Potato___Late_blight:::176.0,1000,Late blight,2,2,Late blight,1.0,True,8.363761e-09,5.5879223e-08,1.0
+1652,Potato___Late_blight/acf05b32-0d7e-423c-96b2-f78b6fdf975d___RS_LB 5309.JPG,Potato___Late_blight:::245.0,1277,Late blight,2,2,Late blight,0.9999981,True,5.9006123e-07,1.2687938e-06,0.9999981
+1653,Potato___Late_blight/ad2396a9-306e-4ca9-88dc-56b2bde77c6b___RS_LB 2755.JPG,Potato___Late_blight:::30.0,1291,Late blight,2,2,Late blight,0.9997546,True,5.187256e-05,0.00019353264,0.9997546
+1655,Potato___Late_blight/ae20cc4e-fe37-48f0-9566-2d2efc5afd38___RS_LB 4290.JPG,Potato___Late_blight:::146.0,1559,Late blight,2,2,Late blight,0.99996364,True,3.4190365e-05,2.087128e-06,0.99996364
+1662,Potato___Late_blight/aec94baf-a0e8-43af-80af-4bab46d84ad8___RS_LB 5100.JPG,Potato___Late_blight:::225.0,1213,Late blight,2,2,Late blight,0.995378,True,0.0041087447,0.0005131804,0.995378
+1663,Potato___Late_blight/af13137c-1561-4c1c-b85b-5ec8930f2b38___RS_LB 5425.JPG,Potato___Late_blight:::247.0,1107,Late blight,2,2,Late blight,0.9999995,True,2.3684807e-08,4.87023e-07,0.9999995
+1666,Potato___Late_blight/afcad9ca-9bd2-4c7b-b034-2b3d0360ac30___RS_LB 2741.JPG,Potato___Late_blight:::28.0,1102,Late blight,2,2,Late blight,0.9978865,True,8.597971e-05,0.0020274667,0.9978865
+1672,Potato___Late_blight/b0eebb8f-c322-4b56-8897-2cc98d474440___RS_LB 5286.JPG,Potato___Late_blight:::243.0,1364,Late blight,2,2,Late blight,0.9970425,True,1.0342358e-06,0.0029564362,0.9970425
+1678,Potato___Late_blight/b2492a9e-c038-48a7-8524-8f0aca7dc870___RS_LB 4291.JPG,Potato___Late_blight:::146.0,1559,Late blight,2,2,Late blight,0.99989665,True,0.00010324584,1.0304531e-07,0.99989665
+1679,Potato___Late_blight/b294595b-8950-4e5b-8dfc-2ad9ca2c5e0a___RS_LB 4475.JPG,Potato___Late_blight:::166.0,1276,Late blight,2,2,Late blight,0.9981659,True,0.0018339375,1.8591093e-07,0.9981659
+1682,Potato___Late_blight/b340ff00-3d44-4394-90c5-797dc39f8389___RS_LB 4953.JPG,Potato___Late_blight:::211.0,1180,Late blight,2,2,Late blight,0.9999871,True,1.5835967e-07,1.270691e-05,0.9999871
+1683,Potato___Late_blight/b367b969-aec9-4555-9ea2-0a982b38be62___RS_LB 4682.JPG,Potato___Late_blight:::179.0,1257,Late blight,2,2,Late blight,0.99993455,True,2.3225869e-07,6.5193e-05,0.99993455
+1686,Potato___Late_blight/b41284a3-27e9-4f0c-8946-4deb0b8fc238___RS_LB 2839.JPG,Potato___Late_blight:::41.0,1061,Late blight,2,1,Healthy,0.6326106,False,6.728166e-05,0.6326106,0.36732206
+1689,Potato___Late_blight/b4e52186-de58-4c06-bbd2-2fb3dbeda13e___RS_LB 2655.JPG,Potato___Late_blight:::19.0,1689,Late blight,2,2,Late blight,0.9988317,True,0.00089139026,0.00027698683,0.9988317
+1692,Potato___Late_blight/b574ad16-1c07-4f70-bf1d-e2314d2dd81f___RS_LB 2849.JPG,Potato___Late_blight:::43.0,1155,Late blight,2,2,Late blight,1.0,True,9.697953e-09,9.733193e-10,1.0
+1711,Potato___Late_blight/b9ad8d86-aadb-44b4-9bba-d6adb446afd7___RS_LB 5188.JPG,Potato___Late_blight:::233.0,1200,Late blight,2,2,Late blight,0.7602627,True,2.0146625e-05,0.23971716,0.7602627
+1715,Potato___Late_blight/baac20f4-7978-4258-8cd0-f3f8fe98bf83___RS_LB 4774.JPG,Potato___Late_blight:::189.0,1032,Late blight,2,2,Late blight,0.7745054,True,0.22517696,0.00031769357,0.7745054
+1721,Potato___Late_blight/bbdf98a1-9e54-4afd-bdfc-870d91627a52___RS_LB 2853.JPG,Potato___Late_blight:::43.0,1155,Late blight,2,2,Late blight,1.0,True,5.2389442e-08,3.5409224e-11,1.0
+1725,Potato___Late_blight/bd586e94-fa36-4aed-be05-7a0028d40118___RS_LB 2650.JPG,Potato___Late_blight:::18.0,1023,Late blight,2,2,Late blight,0.9995227,True,2.3887463e-08,0.00047736175,0.9995227
+1729,Potato___Late_blight/be013aee-1311-4679-ae86-1c6fba5f55e5___RS_LB 2799.JPG,Potato___Late_blight:::36.0,1399,Late blight,2,1,Healthy,0.9404249,False,3.4527013e-05,0.9404249,0.059540592
+1733,Potato___Late_blight/bf6ce80d-ca31-4d72-b56a-dbd6e6f2847a___RS_LB 4022.JPG,Potato___Late_blight:::121.0,1001,Late blight,2,2,Late blight,0.96147776,True,1.7798511e-07,0.03852197,0.96147776
+1739,Potato___Late_blight/c0e1bf8b-8b3d-4e00-bbd7-dc134dd9ca42___RS_LB 3234.JPG,Potato___Late_blight:::85.0,1146,Late blight,2,2,Late blight,0.9999714,True,2.8477172e-05,7.408572e-08,0.9999714
+1741,Potato___Late_blight/c1389cbc-d327-478b-92b3-550c3210ed5a___RS_LB 4025.JPG,Potato___Late_blight:::121.0,1001,Late blight,2,2,Late blight,0.86641556,True,1.4115977e-05,0.13357031,0.86641556
+1743,Potato___Late_blight/c18a017c-262c-41ca-93f3-8fc97ffd7043___RS_LB 4770.JPG,Potato___Late_blight:::189.0,1032,Late blight,2,2,Late blight,0.9758941,True,0.02410389,1.9327013e-06,0.9758941
+1746,Potato___Late_blight/c3134b97-50a1-4aa2-937d-1e15405b9803___RS_LB 4565.JPG,Potato___Late_blight:::172.0,1142,Late blight,2,2,Late blight,0.9999999,True,1.00451345e-07,7.838779e-09,0.9999999
+1749,Potato___Late_blight/c48719ce-1230-465b-b481-177b7e0f7074___RS_LB 3835.JPG,Potato___Late_blight:::99.0,1749,Late blight,2,2,Late blight,0.99134713,True,4.0205128e-07,0.008652505,0.99134713
+1751,Potato___Late_blight/c4c1c25f-0594-4c81-a1e0-a609ee1f0808___RS_LB 2653.JPG,Potato___Late_blight:::19.0,1689,Late blight,2,1,Healthy,0.746687,False,0.00014815565,0.746687,0.25316483
+1755,Potato___Late_blight/c63d5cca-9639-4d42-88c4-13572afa1dda___RS_LB 2747.JPG,Potato___Late_blight:::28.0,1102,Late blight,2,2,Late blight,0.9887888,True,0.002842337,0.008368899,0.9887888
+1756,Potato___Late_blight/c66982eb-dd83-487a-98c6-2aefdf5d7be0___RS_LB 4683.JPG,Potato___Late_blight:::179.0,1257,Late blight,2,2,Late blight,0.9999999,True,5.3278515e-09,1.5894132e-07,0.9999999
+1759,Potato___Late_blight/c6d1bbe7-c1d8-4760-9bb2-a97eac1ca0a8___RS_LB 3838.JPG,Potato___Late_blight:::99.0,1749,Late blight,2,1,Healthy,0.5681416,False,5.94649e-07,0.5681416,0.4318578
+1767,Potato___Late_blight/c7c82b7c-078f-4ba9-90e3-db36a73bda22___RS_LB 5430.JPG,Potato___Late_blight:::247.0,1107,Late blight,2,2,Late blight,0.99999475,True,4.586487e-06,7.352664e-07,0.99999475
+1774,Potato___Late_blight/ca14c4bc-c9a5-4294-835e-6c3b81e61496___RS_LB 3080.JPG,Potato___Late_blight:::70.0,1209,Late blight,2,2,Late blight,0.9999827,True,1.7296126e-05,4.082668e-09,0.9999827
+1781,Potato___Late_blight/cd38f533-9b7d-4afd-bbd9-9ee5ab2aa3e8___RS_LB 2680.JPG,Potato___Late_blight:::21.0,1217,Late blight,2,2,Late blight,0.9999989,True,1.18123594e-07,1.0002077e-06,0.9999989
+1792,Potato___Late_blight/d01b2206-84b5-41f6-9a40-b238282940bd___RS_LB 2631.JPG,Potato___Late_blight:::17.0,1066,Late blight,2,2,Late blight,0.9484732,True,0.030666262,0.020860584,0.9484732
+1793,Potato___Late_blight/d0262161-b887-4357-b707-cde01cf5726d___RS_LB 3044.JPG,Potato___Late_blight:::64.0,1224,Late blight,2,2,Late blight,0.99998474,True,8.2710485e-06,6.9822327e-06,0.99998474
+1811,Potato___Late_blight/d42061d8-9da0-4190-8dd0-d3629f0cfa53___RS_LB 3954.JPG,Potato___Late_blight:::113.0,1394,Late blight,2,2,Late blight,0.99961036,True,0.00036925005,2.0382435e-05,0.99961036
+1812,Potato___Late_blight/d438f9b3-2952-425e-8c5f-a92a21b35f5f___RS_LB 4470.JPG,Potato___Late_blight:::165.0,1502,Late blight,2,2,Late blight,0.75257725,True,0.24736212,6.069123e-05,0.75257725
+1828,Potato___Late_blight/d7e7afff-cb91-4209-bf42-ce579f273cce___RS_LB 4468.JPG,Potato___Late_blight:::165.0,1502,Late blight,2,2,Late blight,0.8145625,True,0.00014757054,0.18528992,0.8145625
+1829,Potato___Late_blight/d7ef98cc-2d20-42ef-983a-5e45805a8ee6___RS_LB 3841.JPG,Potato___Late_blight:::100.0,1336,Late blight,2,2,Late blight,0.9999976,True,2.740143e-08,2.3397822e-06,0.9999976
+1834,Potato___Late_blight/d8e3b97f-d362-4e05-8600-a103580aace4___RS_LB 4773.JPG,Potato___Late_blight:::189.0,1032,Late blight,2,2,Late blight,0.9993318,True,0.00066795223,2.860259e-07,0.9993318
+1838,Potato___Late_blight/d98195f0-bdf8-4e0d-9fd5-af86cfed2a6c___RS_LB 4790.JPG,Potato___Late_blight:::192.0,1076,Late blight,2,2,Late blight,0.9943663,True,0.0055433004,9.0411246e-05,0.9943663
+1841,Potato___Late_blight/d99f0d05-6ee3-440c-9dc6-48f7ba2bfc24___RS_LB 2654.JPG,Potato___Late_blight:::19.0,1689,Late blight,2,2,Late blight,0.98998827,True,3.847497e-07,0.010011355,0.98998827
+1858,Potato___Late_blight/dd9b9122-fd29-4986-9dc3-330d4a48ccc3___RS_LB 5290.JPG,Potato___Late_blight:::243.0,1364,Late blight,2,1,Healthy,0.7553042,False,6.0213566e-05,0.7553042,0.24463561
+1865,Potato___Late_blight/df40ffa7-8efd-4720-8786-a30b9011dcfc___RS_LB 4150.JPG,Potato___Late_blight:::141.0,1267,Late blight,2,2,Late blight,0.9941467,True,6.959828e-07,0.0058525726,0.9941467
+1866,Potato___Late_blight/df5eb1ff-9261-45ab-ae3f-bf942cdf1a72___RS_LB 2947.JPG,Potato___Late_blight:::55.0,1003,Late blight,2,2,Late blight,0.99997663,True,3.2500648e-06,2.0174082e-05,0.99997663
+1867,Potato___Late_blight/df60df5b-a619-4b38-926d-6372c0f6329a___RS_LB 5308.JPG,Potato___Late_blight:::245.0,1277,Late blight,2,2,Late blight,0.99997497,True,7.947219e-06,1.7057228e-05,0.99997497
+1868,Potato___Late_blight/df6898c4-f3a1-4ff2-8f44-3bc45a8d4ec5___RS_LB 3316.JPG,Potato___Late_blight:::96.0,1040,Late blight,2,2,Late blight,0.8890977,True,0.0024365967,0.108465806,0.8890977
+1872,Potato___Late_blight/e0460bd7-100c-411f-ae0b-f69bfe360313___RS_LB 5310.JPG,Potato___Late_blight:::245.0,1277,Late blight,2,2,Late blight,0.9999509,True,6.048159e-07,4.850077e-05,0.9999509
+1876,Potato___Late_blight/e0c879c8-ebf3-43d0-9693-7a747fb5ba75___RS_LB 3956.JPG,Potato___Late_blight:::113.0,1394,Late blight,2,2,Late blight,0.79470915,True,5.653369e-05,0.20523424,0.79470915
+1884,Potato___Late_blight/e2326741-ee59-4e3c-86bf-9e81ccf50b6b___RS_LB 4147.JPG,Potato___Late_blight:::141.0,1267,Late blight,2,2,Late blight,0.99842155,True,0.0003248572,0.0012536526,0.99842155
+1899,Potato___Late_blight/e4a264b9-fbae-4f38-86ce-d0a7d70e92e1___RS_LB 5211.JPG,Potato___Late_blight:::236.0,1045,Late blight,2,2,Late blight,0.9995479,True,0.00045109424,9.698792e-07,0.9995479
+1901,Potato___Late_blight/e575421c-a9d4-4c0e-8027-b12fca1e3ac9___RS_LB 2806.JPG,Potato___Late_blight:::36.0,1399,Late blight,2,2,Late blight,0.9979007,True,0.00015629418,0.0019429377,0.9979007
+1908,Potato___Late_blight/e9429874-1098-43af-bc38-0acc0b93f4f9___RS_LB 2682.JPG,Potato___Late_blight:::21.0,1217,Late blight,2,2,Late blight,0.9999988,True,6.66162e-08,1.1128735e-06,0.9999988
+1909,Potato___Late_blight/e956d757-4016-4d20-96a6-6844787ddc46___RS_LB 4815.JPG,Potato___Late_blight:::194.0,1028,Late blight,2,2,Late blight,0.99891245,True,0.00097496103,0.0001127015,0.99891245
+1911,Potato___Late_blight/e9642678-b019-4ac2-a960-66fcccb2ccaa___RS_LB 2948.JPG,Potato___Late_blight:::55.0,1003,Late blight,2,2,Late blight,0.9999316,True,6.093824e-08,6.831606e-05,0.9999316
+1912,Potato___Late_blight/e986907b-6948-4c72-93d3-29cb795cc9a1___RS_LB 3837.JPG,Potato___Late_blight:::99.0,1749,Late blight,2,1,Healthy,0.66572344,False,1.7191766e-08,0.66572344,0.33427656
+1917,Potato___Late_blight/ea356b9c-9090-4f0d-9083-d1f63c77372d___RS_LB 2800.JPG,Potato___Late_blight:::36.0,1399,Late blight,2,1,Healthy,0.99513596,False,3.1838147e-06,0.99513596,0.0048608817
+1918,Potato___Late_blight/ea542556-e7f6-416c-8451-149916f4574e___RS_LB 3086.JPG,Potato___Late_blight:::70.0,1209,Late blight,2,2,Late blight,1.0,True,2.2959048e-08,1.2497624e-08,1.0
+1924,Potato___Late_blight/ebd47dca-590b-43c4-812d-32f95b776690___RS_LB 3834.JPG,Potato___Late_blight:::99.0,1749,Late blight,2,2,Late blight,0.81311816,True,2.6486425e-06,0.18687926,0.81311816
+1926,Potato___Late_blight/ec5974a3-4c73-4129-a372-8ddec73eb246___RS_LB 3034.JPG,Potato___Late_blight:::63.0,1079,Late blight,2,2,Late blight,0.999998,True,1.8469289e-06,2.0259206e-07,0.999998
+1932,Potato___Late_blight/ee09546f-d7cd-4af9-9445-41745638c9c3___RS_LB 4471.JPG,Potato___Late_blight:::165.0,1502,Late blight,2,2,Late blight,0.98036456,True,2.053066e-06,0.019633371,0.98036456
+1937,Potato___Late_blight/f083d357-23f8-45e6-9fac-87e5d0ab9cac___RS_LB 3317.JPG,Potato___Late_blight:::96.0,1040,Late blight,2,1,Healthy,0.85805154,False,0.027230982,0.85805154,0.114717476
+1941,Potato___Late_blight/f1a2b03a-d724-4f81-a8d7-d7f38f26ea29___RS_LB 3039.JPG,Potato___Late_blight:::64.0,1224,Late blight,2,2,Late blight,0.9999937,True,6.349066e-06,1.4480689e-08,0.9999937
+1943,Potato___Late_blight/f2676f08-798e-4291-8aa2-0655ca54cb07___RS_LB 4292.JPG,Potato___Late_blight:::146.0,1559,Late blight,2,2,Late blight,0.99999523,True,2.1364783e-06,2.6542796e-06,0.99999523
+1946,Potato___Late_blight/f37f6160-4f5b-447f-b497-cc6eb7662e3b___RS_LB 4951.JPG,Potato___Late_blight:::211.0,1180,Late blight,2,2,Late blight,0.9999987,True,1.0132582e-07,1.2309193e-06,0.9999987
+1948,Potato___Late_blight/f46c0317-fc28-4b5b-a09d-b52ef54fae67___RS_LB 3889.JPG,Potato___Late_blight:::107.0,1299,Late blight,2,2,Late blight,0.9999131,True,8.4992884e-05,1.9139106e-06,0.9999131
+1951,Potato___Late_blight/f4e6847d-d381-4849-9ff1-930cfb597d08___RS_LB 5097.JPG,Potato___Late_blight:::225.0,1213,Late blight,2,2,Late blight,0.99985015,True,1.1780006e-05,0.00013802128,0.99985015
+1958,Potato___Late_blight/f68e448a-c2f5-4638-a7cb-45e73083ae4a___RS_LB 3892.JPG,Potato___Late_blight:::107.0,1299,Late blight,2,2,Late blight,0.97861516,True,0.02130104,8.380355e-05,0.97861516
+1970,Potato___Late_blight/f964b423-2146-4523-9f71-d7937c475bf0___RS_LB 3842.JPG,Potato___Late_blight:::100.0,1336,Late blight,2,2,Late blight,0.9999852,True,4.4387267e-09,1.48077215e-05,0.9999852
+1975,Potato___Late_blight/faf67766-afc0-4f41-af0b-a3971fe325c7___RS_LB 4777.JPG,Potato___Late_blight:::190.0,1308,Late blight,2,2,Late blight,0.9999994,True,5.5571246e-07,1.738919e-08,0.9999994
+1990,Potato___Late_blight/fdf53f6c-db92-48b9-9e06-0358e4114be6___RS_LB 2656.JPG,Potato___Late_blight:::19.0,1689,Late blight,2,2,Late blight,0.99293846,True,0.0031139157,0.003947683,0.99293846
+1999,Potato___Late_blight/fff55a7e-2f86-4747-8d31-f1fde3c307aa___RS_LB 3081.JPG,Potato___Late_blight:::70.0,1209,Late blight,2,2,Late blight,0.99999917,True,8.361067e-07,9.0248e-09,0.99999917
+2001,Potato___healthy/03da9931-e514-4cc7-b04a-8f474a133ce5___RS_HL 1830.JPG,Potato___healthy:::12.0,2001,Healthy,1,1,Healthy,0.9995528,True,1.4497209e-08,0.9995528,0.00044713824
+2007,Potato___healthy/0f4ebc5a-d646-436a-919d-961342997cde___RS_HL 4183.JPG,Potato___healthy:::32.0,2007,Healthy,1,1,Healthy,0.999995,True,5.9470087e-09,0.999995,4.9975865e-06
+2020,Potato___healthy/20ac28d6-5708-4e31-8676-1b1979de094f___RS_HL 1735.JPG,Potato___healthy:::1.0,2020,Healthy,1,1,Healthy,0.99998856,True,5.5853754e-08,0.99998856,1.1346726e-05
+2027,Potato___healthy/2e0b8b4b-e900-408b-b760-730690bbd382___RS_HL 1901.JPG,Potato___healthy:::20.0,2027,Healthy,1,1,Healthy,0.99999905,True,2.2825775e-07,0.99999905,7.695247e-07
+2052,Potato___healthy/54f86311-9d76-421b-b401-0b02f6e738a5___RS_HL 4172.JPG,Potato___healthy:::31.0,2052,Healthy,1,1,Healthy,0.9999931,True,2.240822e-09,0.9999931,6.963558e-06
+2056,Potato___healthy/57e262fc-e0ba-44db-a967-5ba6f1826e49___RS_HL 1897.JPG,Potato___healthy:::20.0,2027,Healthy,1,1,Healthy,0.9993017,True,4.3973e-06,0.9993017,0.0006939121
+2057,Potato___healthy/58a98860-86d8-41e7-9f8c-cc2ca5e90012___RS_HL 1758.JPG,Potato___healthy:::4.0,2057,Healthy,1,1,Healthy,0.9996482,True,7.942775e-08,0.9996482,0.00035170757
+2060,Potato___healthy/5d505af8-3f73-4781-980c-a4a696a04550___RS_HL 1934.JPG,Potato___healthy:::24.0,2060,Healthy,1,1,Healthy,0.9999994,True,1.1414426e-08,0.9999994,5.820674e-07
+2063,Potato___healthy/5ea316eb-10a2-42c0-b781-40d90356ccaa___RS_HL 1935.JPG,Potato___healthy:::24.0,2060,Healthy,1,1,Healthy,0.9999914,True,8.6245464e-08,0.9999914,8.531264e-06
+2069,Potato___healthy/6f4b9acd-f34d-4771-a6bc-2001de2dd1d3___RS_HL 1898.JPG,Potato___healthy:::20.0,2027,Healthy,1,1,Healthy,0.99999726,True,1.277155e-07,0.99999726,2.6144253e-06
+2073,Potato___healthy/774875d3-438a-4305-afe2-7d59e2925dc4___RS_HL 1759.JPG,Potato___healthy:::4.0,2057,Healthy,1,1,Healthy,0.99999464,True,7.844591e-08,0.99999464,5.3207377e-06
+2075,Potato___healthy/7948ada9-eabc-4cb7-a579-b73e938eb716___RS_HL 4185.JPG,Potato___healthy:::32.0,2007,Healthy,1,1,Healthy,0.99781007,True,3.5698292e-07,0.99781007,0.0021895953
+2080,Potato___healthy/80bb8697-bfab-449b-b870-e1ed2089df58___RS_HL 1827.JPG,Potato___healthy:::12.0,2001,Healthy,1,1,Healthy,0.9999976,True,1.095659e-07,0.9999976,2.2731906e-06
+2087,Potato___healthy/8c1e1281-5937-4559-a02f-02817de6e122___RS_HL 4173.JPG,Potato___healthy:::31.0,2052,Healthy,1,1,Healthy,0.99996126,True,9.32742e-09,0.99996126,3.8766142e-05
+2088,Potato___healthy/907f26b7-a14f-463f-a41e-f35d6e0f1417___RS_HL 1757.JPG,Potato___healthy:::4.0,2057,Healthy,1,1,Healthy,0.9999933,True,3.741833e-07,0.9999933,6.27895e-06
+2090,Potato___healthy/929107f1-4ae9-4dae-8319-ae7cf4804236___RS_HL 1932.JPG,Potato___healthy:::24.0,2060,Healthy,1,1,Healthy,1.0,True,1.8609636e-10,1.0,7.3757023e-09
+2101,Potato___healthy/a8d687be-3777-403f-bae7-5c8c19340b3f___RS_HL 1738.JPG,Potato___healthy:::1.0,2020,Healthy,1,1,Healthy,0.999928,True,3.3868503e-06,0.999928,6.8591115e-05
+2105,Potato___healthy/b0fe9fe9-52e7-40e4-b4c0-769f1a0c7fb9___RS_HL 4175.JPG,Potato___healthy:::31.0,2052,Healthy,1,1,Healthy,0.99993086,True,4.2702194e-08,0.99993086,6.9089336e-05
+2106,Potato___healthy/b28c43f9-5844-4e9b-86bf-36bc114cae07___RS_HL 1736.JPG,Potato___healthy:::1.0,2020,Healthy,1,1,Healthy,0.9999894,True,1.28802675e-08,0.9999894,1.0617582e-05
+2107,Potato___healthy/b35b9f8b-daca-4d12-a5be-defe68d0acc5___RS_HL 1903.JPG,Potato___healthy:::20.0,2027,Healthy,1,1,Healthy,0.9999877,True,6.8058546e-07,0.9999877,1.1556351e-05
+2109,Potato___healthy/b42621c3-f751-46e1-a8d2-83ed85b90554___RS_HL 1740.JPG,Potato___healthy:::1.0,2020,Healthy,1,1,Healthy,0.99999917,True,3.5097322e-08,0.99999917,8.1211385e-07
+2114,Potato___healthy/b925ad3e-fc49-497d-a6eb-115f0de20800___RS_HL 4170.JPG,Potato___healthy:::31.0,2052,Healthy,1,1,Healthy,0.9999759,True,6.472576e-06,0.9999759,1.7658162e-05
+2117,Potato___healthy/bb328d40-e4e6-4b84-a92a-e7cb3922c19d___RS_HL 1829.JPG,Potato___healthy:::12.0,2001,Healthy,1,1,Healthy,0.99999774,True,4.5550337e-08,0.99999774,2.1906665e-06
+2123,Potato___healthy/c6204cb3-cd9f-4d7b-92a6-9773fe562cab___RS_HL 1939.JPG,Potato___healthy:::24.0,2060,Healthy,1,1,Healthy,0.9999901,True,1.4305361e-07,0.9999901,9.742951e-06
+2126,Potato___healthy/c9ad5c9a-c9b0-4e07-9e03-9e9edfd58a19___RS_HL 1755.JPG,Potato___healthy:::4.0,2057,Healthy,1,1,Healthy,0.9999995,True,2.351909e-09,0.9999995,5.125463e-07
+2128,Potato___healthy/d227e4c8-e203-4aa4-b813-25b96baa2869___RS_HL 1831.JPG,Potato___healthy:::12.0,2001,Healthy,1,1,Healthy,0.9999782,True,6.8341954e-08,0.9999782,2.1694914e-05
+2134,Potato___healthy/dca8ac5c-b925-435a-a5e9-da09fa8938a1___RS_HL 4182.JPG,Potato___healthy:::32.0,2007,Healthy,1,1,Healthy,0.9958413,True,8.3767026e-07,0.9958413,0.0041577816
+2149,Potato___healthy/f66af6c0-6fc6-4020-b1de-a73685d497c2___RS_HL 4181.JPG,Potato___healthy:::32.0,2007,Healthy,1,1,Healthy,0.99997365,True,9.864274e-08,0.99997365,2.6300942e-05

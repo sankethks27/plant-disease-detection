@@ -1,0 +1,34 @@
+{
+  "dataset": "PlantVillage potato original color subset",
+  "total_images": 2152,
+  "labels": [
+    "Early blight",
+    "Healthy",
+    "Late blight"
+  ],
+  "input_shape": [
+    96,
+    96,
+    3
+  ],
+  "train_images": 1292,
+  "validation_images": 432,
+  "test_images": 428,
+  "source_groups": 538,
+  "split_groups": 538,
+  "train_groups": 323,
+  "validation_groups": 108,
+  "test_groups": 107,
+  "exact_original_pixel_repeat_rows": 0,
+  "exact_resized_pixel_repeat_rows": 0,
+  "group_overlap": 0,
+  "cross_split_pixel_overlap": 0,
+  "source_image_count_by_class": {
+    "Early blight": 1000,
+    "Healthy": 152,
+    "Late blight": 1000
+  },
+  "seed": 42,
+  "archive_sha256": "0ed3fee0ad87908a71a5ed4d03348974aa7ba8954a8ab162749ec6995821eb16",
+  "leaf_map_sha256": "3b4b253683c6911744959a3870a92509b1faa1ee34e9f8585e21d0fe6337a25b"
+}

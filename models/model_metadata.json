@@ -1,0 +1,40 @@
+{
+  "selected_model": "mobilenet_finetuned",
+  "selection_rule": "max validation macro F1; lower total parameters, then alphabetical name for exact ties",
+  "class_names": [
+    "Early blight",
+    "Healthy",
+    "Late blight"
+  ],
+  "input_shape": [
+    96,
+    96,
+    3
+  ],
+  "input_dtype": "uint8 RGB; preprocessing and train-only augmentation internal",
+  "seed": 42,
+  "batch_size": 64,
+  "class_weights": {
+    "Early blight": 0.7177777777777777,
+    "Healthy": 4.681159420289855,
+    "Late blight": 0.7177777777777777
+  },
+  "training_seconds": {
+    "scratch_cnn": 26.41,
+    "mobilenet_frozen": 42.53,
+    "mobilenet_finetuned": 25.92
+  },
+  "epoch_limits": {
+    "scratch_cnn": 10,
+    "mobilenet_frozen": 8,
+    "mobilenet_finetuned": 4
+  },
+  "source_imagenet_weights": "mobilenet_v2_imagenet_0.5_96_no_top.h5",
+  "weights_sha256": "9caa6295420b1e6e918589e98a959def1e1b6975e8a429b5b67179a06c4f5d30",
+  "pretrained_source": "https://storage.googleapis.com/tensorflow/keras-applications/mobilenet_v2/mobilenet_v2_weights_tf_dim_ordering_tf_kernels_0.5_96_no_top.h5",
+  "tensorflow_version": "2.20.0",
+  "python_version": "3.12.10",
+  "numpy_version": "2.5.5",
+  "ece": 0.019092939167379235,
+  "mean_test_confidence": 0.9774283170700073
+}

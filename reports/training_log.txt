@@ -1,0 +1,51 @@
+
+TRAIN scratch_cnn: 10 maximum epochs, trainable params 76659
+Epoch 1/10
+21/21 - 16s - 738ms/step - accuracy: 0.7307 - loss: 0.6017 - val_accuracy: 0.4630 - val_loss: 1.5197 - val_macro_f1: 0.2110
+Epoch 2/10
+21/21 - 13s - 603ms/step - accuracy: 0.9079 - loss: 0.2539 - val_accuracy: 0.8773 - val_loss: 0.3584 - val_macro_f1: 0.8297
+Epoch 3/10
+21/21 - 31s - 1s/step - accuracy: 0.9389 - loss: 0.1722 - val_accuracy: 0.7986 - val_loss: 0.6080 - val_macro_f1: 0.7303
+Epoch 4/10
+21/21 - 39s - 2s/step - accuracy: 0.9481 - loss: 0.1532 - val_accuracy: 0.7731 - val_loss: 0.8805 - val_macro_f1: 0.7000
+Epoch 5/10
+21/21 - 10s - 482ms/step - accuracy: 0.9373 - loss: 0.1497 - val_accuracy: 0.7569 - val_loss: 0.7948 - val_macro_f1: 0.6794
+Epoch 6/10
+21/21 - 6s - 307ms/step - accuracy: 0.9296 - loss: 0.1646 - val_accuracy: 0.8056 - val_loss: 0.6905 - val_macro_f1: 0.7239
+VALIDATION {'model': 'scratch_cnn', 'accuracy': 0.8773148148148148, 'balanced_accuracy': 0.8854166666666666, 'macro_f1': 0.8296655053162237, 'weighted_f1': 0.8805595204358527, 'macro_precision': 0.8029632632658815, 'disease_recall': 0.945, 'healthy_recall': 0.90625, 'log_loss': 0.3583731603865595, 'parameters': 77107, 'trainable_parameters': 76659, 'best_epoch': 2}
+
+TRAIN mobilenet_frozen: 8 maximum epochs, trainable params 82179
+Epoch 1/8
+21/21 - 63s - 3s/step - accuracy: 0.8057 - loss: 0.4406 - val_accuracy: 0.8866 - val_loss: 0.3123 - val_macro_f1: 0.8263
+Epoch 2/8
+21/21 - 9s - 435ms/step - accuracy: 0.9466 - loss: 0.1213 - val_accuracy: 0.9282 - val_loss: 0.1958 - val_macro_f1: 0.8677
+Epoch 3/8
+21/21 - 10s - 453ms/step - accuracy: 0.9489 - loss: 0.0906 - val_accuracy: 0.9375 - val_loss: 0.1506 - val_macro_f1: 0.8899
+Epoch 4/8
+21/21 - 27s - 1s/step - accuracy: 0.9706 - loss: 0.0724 - val_accuracy: 0.9329 - val_loss: 0.2189 - val_macro_f1: 0.8792
+Epoch 5/8
+21/21 - 30s - 1s/step - accuracy: 0.9721 - loss: 0.0705 - val_accuracy: 0.9282 - val_loss: 0.2568 - val_macro_f1: 0.8717
+Epoch 6/8
+21/21 - 15s - 704ms/step - accuracy: 0.9760 - loss: 0.0553 - val_accuracy: 0.9537 - val_loss: 0.1512 - val_macro_f1: 0.9220
+Epoch 7/8
+21/21 - 9s - 440ms/step - accuracy: 0.9783 - loss: 0.0461 - val_accuracy: 0.9514 - val_loss: 0.1722 - val_macro_f1: 0.9188
+Epoch 8/8
+21/21 - 40s - 2s/step - accuracy: 0.9853 - loss: 0.0362 - val_accuracy: 0.9421 - val_loss: 0.2025 - val_macro_f1: 0.9015
+VALIDATION {'model': 'mobilenet_frozen', 'accuracy': 0.9537037037037037, 'balanced_accuracy': 0.9579166666666667, 'macro_f1': 0.9219579912527248, 'weighted_f1': 0.9546713842474029, 'macro_precision': 0.8980463980463981, 'disease_recall': 0.9725, 'healthy_recall': 0.96875, 'log_loss': 0.15115042455019956, 'parameters': 788403, 'trainable_parameters': 82179, 'best_epoch': 6}
+
+TRAIN mobilenet_finetuned: 4 maximum epochs, trainable params 526019
+Epoch 1/4
+21/21 - 58s - 3s/step - accuracy: 0.9791 - loss: 0.0578 - val_accuracy: 0.9306 - val_loss: 0.2582 - val_macro_f1: 0.8813
+Epoch 2/4
+21/21 - 11s - 514ms/step - accuracy: 0.9861 - loss: 0.0342 - val_accuracy: 0.9537 - val_loss: 0.2041 - val_macro_f1: 0.9233
+Epoch 3/4
+21/21 - 19s - 918ms/step - accuracy: 0.9760 - loss: 0.0502 - val_accuracy: 0.9583 - val_loss: 0.1191 - val_macro_f1: 0.9336
+Epoch 4/4
+21/21 - 30s - 1s/step - accuracy: 0.9799 - loss: 0.0530 - val_accuracy: 0.9491 - val_loss: 0.2024 - val_macro_f1: 0.9198
+VALIDATION {'model': 'mobilenet_finetuned', 'accuracy': 0.9583333333333334, 'balanced_accuracy': 0.9525, 'macro_f1': 0.9336427343544741, 'weighted_f1': 0.9585617687290403, 'macro_precision': 0.9189986405606101, 'disease_recall': 0.9825, 'healthy_recall': 0.9375, 'log_loss': 0.11906392822050957, 'parameters': 788403, 'trainable_parameters': 526019, 'best_epoch': 3}
+SELECTED ON VALIDATION: mobilenet_finetuned
+              model  accuracy  balanced_accuracy  macro_f1  weighted_f1  macro_precision  disease_recall  healthy_recall  log_loss
+        class_prior  0.467290           0.333333  0.212314     0.297637         0.155763           1.000        0.000000  0.889690
+        scratch_cnn  0.887850           0.909762  0.852465     0.889398         0.822464           0.960        0.964286  0.326175
+   mobilenet_frozen  0.967290           0.976667  0.949175     0.967641         0.927864           0.985        1.000000  0.077556
+mobilenet_finetuned  0.981308           0.986667  0.986664     0.981304         0.986955           1.000        1.000000  0.038105

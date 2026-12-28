@@ -1,0 +1,15 @@
+test_checkpoint_selection (test_project.TestProject.test_checkpoint_selection) ... ok
+test_figures_and_predictions (test_project.TestProject.test_figures_and_predictions) ... ok
+test_full_replay (test_project.TestProject.test_full_replay) ... ok
+test_group_metrics (test_project.TestProject.test_group_metrics) ... ok
+test_image_arrays (test_project.TestProject.test_image_arrays) ... ok
+test_leaf_split_and_exact_duplicates (test_project.TestProject.test_leaf_split_and_exact_duplicates) ... ok
+test_original_images (test_project.TestProject.test_original_images) ... ok
+test_predicted_probabilities_and_metrics (test_project.TestProject.test_predicted_probabilities_and_metrics) ... ok
+test_pretrained_weights (test_project.TestProject.test_pretrained_weights) ... ok
+test_real_source_example (test_project.TestProject.test_real_source_example) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 14.901s
+
+OK
