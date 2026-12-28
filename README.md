@@ -1,4 +1,11 @@
 # Phase 21 · Project 19 — Plant Disease Detection
+
+## Project Results
+
+### Plant Disease Classification
+
+![Plant Disease Predictions](screenshots/predictions.png)
+
 **Advanced | Python · Computer Vision · CNN · TensorFlow/Keras · Transfer Learning**
 
 ## Objective
