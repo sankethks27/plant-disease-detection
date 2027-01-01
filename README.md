@@ -6,6 +6,10 @@
 
 ![Plant Disease Predictions](reports/figures/11_plant_disease_overview.png)
 
+## Streamlit Live Application
+
+https://wkpcfxu35vpekek98wa9wm.streamlit.app/
+
 **Advanced | Python · Computer Vision · CNN · TensorFlow/Keras · Transfer Learning**
 
 ## Objective
