@@ -1,6 +1,5 @@
 # Python 3.12 recommended. Native Windows TensorFlow runs on CPU.
 tensorflow==2.20.0
-keras==3.16.0
 pandas==2.2.3
 scipy==1.17.0
 scikit-learn==1.8.0
