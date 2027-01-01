@@ -1,3 +1,4 @@
+
 from pathlib import Path
 import json
 
@@ -12,7 +13,8 @@ from PIL import Image, ImageOps
 # PATH CONFIGURATION
 # --------------------------------------------------
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+# app.py is located in the repository root.
+PROJECT_ROOT = Path(__file__).resolve().parent
 
 MODEL_DIR = PROJECT_ROOT / "models"
 METADATA_PATH = MODEL_DIR / "model_metadata.json"
@@ -36,13 +38,44 @@ st.set_page_config(
 @st.cache_data
 def load_metadata():
 
-    if not METADATA_PATH.exists():
+    if not METADATA_PATH.is_file():
+
         raise FileNotFoundError(
-            "Model metadata file not found."
+            f"Metadata file not found: {METADATA_PATH}\n"
+            f"Expected location: {MODEL_DIR}"
         )
 
-    with open(METADATA_PATH, "r", encoding="utf-8") as file:
-        return json.load(file)
+    with open(
+        METADATA_PATH,
+        "r",
+        encoding="utf-8"
+    ) as file:
+
+        metadata = json.load(file)
+
+    required_keys = ["selected_model", "class_names"]
+
+    for key in required_keys:
+
+        if key not in metadata:
+
+            raise ValueError(
+                f"Missing '{key}' in model_metadata.json"
+            )
+
+    if not isinstance(metadata["class_names"], list):
+
+        raise ValueError(
+            "class_names must be a list."
+        )
+
+    if not metadata["class_names"]:
+
+        raise ValueError(
+            "class_names cannot be empty."
+        )
+
+    return metadata
 
 
 # --------------------------------------------------
@@ -56,9 +89,23 @@ def load_model():
 
     selected_model = metadata["selected_model"]
 
+    if not isinstance(selected_model, str):
+
+        raise ValueError(
+            "selected_model must be a string."
+        )
+
     model_path = MODEL_DIR / f"{selected_model}.keras"
 
-    if not model_path.exists():
+    # Prevent invalid paths in metadata
+    if model_path.parent != MODEL_DIR:
+
+        raise ValueError(
+            "Invalid model filename in metadata."
+        )
+
+    if not model_path.is_file():
+
         raise FileNotFoundError(
             f"Trained model not found: {model_path}"
         )
@@ -103,7 +150,7 @@ def preprocess_image(image):
 # PREDICTION
 # --------------------------------------------------
 
-def predict_disease(model, image):
+def predict_disease(model, image, metadata):
 
     processed_image = preprocess_image(image)
 
@@ -112,9 +159,10 @@ def predict_disease(model, image):
         training=False
     ).numpy()[0]
 
-    class_names = load_metadata()["class_names"]
+    class_names = metadata["class_names"]
 
     if len(predictions) != len(class_names):
+
         raise ValueError(
             "Model output does not match class metadata."
         )
@@ -166,11 +214,8 @@ with st.sidebar:
     st.subheader("Model Details")
 
     st.write("Architecture: MobileNetV2")
-
     st.write("Input size: 96 × 96 RGB")
-
     st.write("Classes: 3")
-
     st.write("Framework: TensorFlow / Keras")
 
     st.divider()
@@ -187,15 +232,16 @@ with st.sidebar:
 
 try:
 
-    model = load_model()
+    with st.spinner("Loading trained model..."):
 
-    metadata = load_metadata()
+        metadata = load_metadata()
+
+        model = load_model()
 
 except Exception as error:
 
     st.error(
-        "Unable to load the trained model. "
-        "Please check the deployment logs."
+        "Unable to load the trained model."
     )
 
     st.exception(error)
@@ -273,7 +319,11 @@ if uploaded_file is not None:
                 ):
 
                     predicted_class, confidence, scores = (
-                        predict_disease(model, image)
+                        predict_disease(
+                            model,
+                            image,
+                            metadata
+                        )
                     )
 
                 st.success(
@@ -285,7 +335,9 @@ if uploaded_file is not None:
                     f"{confidence * 100:.2f}%"
                 )
 
-                st.subheader("Class-wise Prediction Scores")
+                st.subheader(
+                    "Class-wise Prediction Scores"
+                )
 
                 class_names = metadata["class_names"]
 
@@ -299,7 +351,7 @@ if uploaded_file is not None:
                     )
 
                     st.progress(
-                        float(score)
+                        float(np.clip(score, 0, 1))
                     )
 
                 st.info(
